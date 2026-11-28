@@ -1,24 +1,24 @@
-Salford City 16 10 3 3 27 17 10 33
-Barnet 15 8 6 1 30 19 11 30
-Chesterfield 16 7 4 5 30 22 8 25
-Grimsby Town 16 6 6 4 28 19 9 24
-York City 16 6 6 4 25 21 4 24
-Crewe Alexandra 16 5 9 2 22 22 0 24
-Walsall 14 5 8 1 21 12 9 23
-Exeter City 16 6 5 5 13 10 3 23
-Newport County 16 5 7 4 24 19 5 22
-Tranmere Rovers 16 5 7 4 21 19 2 22
-Gillingham 16 5 6 5 23 24 -1 21
-Cheltenham Town 16 6 3 7 23 29 -6 21
-Shrewsbury Town 16 6 3 7 20 27 -7 21
-Accrington 16 4 8 4 26 22 4 20
-Fleetwood Town 16 5 5 6 20 20 0 20
-Northampton Town 16 4 7 5 14 14 0 19
-Port Vale 15 5 4 6 16 19 -3 19
-Bristol Rovers 16 6 1 9 20 25 -5 19
-Swindon Town 16 5 4 7 16 23 -7 19
-Oldham Athletic 16 4 4 8 17 22 -5 16
-Colchester United 15 3 6 6 15 21 -6 15
-Rochdale 16 4 3 9 19 30 -11 15
-Rotherham United 15 2 7 6 18 25 -7 13
-Crawley Town 14 3 4 7 15 22 -7 13
+Salford City 17 10 3 4 28 19 9 33
+Barnet 16 8 6 2 31 21 10 30
+Chesterfield 17 8 4 5 32 22 10 28
+Grimsby Town 17 7 6 4 31 21 10 27
+Walsall 15 6 8 1 24 12 12 26
+Tranmere Rovers 17 6 7 4 24 20 4 25
+York City 17 6 6 5 26 23 3 24
+Exeter City 17 6 6 5 13 10 3 24
+Gillingham 17 6 6 5 25 25 0 24
+Crewe Alexandra 17 5 9 3 24 25 -1 24
+Cheltenham Town 17 7 3 7 26 30 -4 24
+Newport County 17 5 7 5 26 22 4 22
+Port Vale 16 6 4 6 19 21 -2 22
+Accrington 17 4 9 4 27 23 4 21
+Fleetwood Town 17 5 6 6 21 21 0 21
+Shrewsbury Town 17 6 3 8 21 30 -9 21
+Northampton Town 17 4 7 6 14 17 -3 19
+Bristol Rovers 17 6 1 10 21 28 -7 19
+Swindon Town 17 5 4 8 16 25 -9 19
+Colchester United 16 4 6 6 17 22 -5 18
+Rochdale 17 5 3 9 21 31 -10 18
+Rotherham United 16 3 7 6 23 25 -2 16
+Oldham Athletic 17 4 4 9 17 27 -10 16
+Crawley Town 15 3 5 7 15 22 -7 14
