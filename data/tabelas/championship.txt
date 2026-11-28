@@ -1,24 +1,24 @@
-Middlesbrough 17 10 5 2 34 20 14 35
-Stoke City 17 11 2 4 27 19 8 35
-Wolverhampton 17 10 4 3 31 19 12 34
-Birmingham City 17 9 5 3 30 15 15 32
-West Bromwich 17 9 5 3 28 18 10 32
-Southampton 17 9 5 3 32 16 16 28
-Queens Park Rangers 17 7 7 3 26 19 7 28
+Middlesbrough 18 10 5 3 34 22 12 35
+Wolverhampton 18 10 5 3 31 19 12 35
+West Bromwich 18 10 5 3 29 18 11 35
+Stoke City 18 11 2 5 27 20 7 35
+Birmingham City 18 9 5 4 32 19 13 32
+Southampton 18 10 5 3 34 16 18 31
+Queens Park Rangers 18 7 8 3 27 20 7 29
+Blackburn Rovers 18 8 4 6 26 25 1 28
+West Ham 18 7 6 5 39 25 14 27
+Sheffield United 18 7 6 5 27 21 6 27
 Swansea City 17 8 3 6 25 22 3 27
-Sheffield United 17 7 5 5 26 20 6 26
-Portsmouth 17 7 5 5 22 19 3 26
-Norwich City 17 8 1 8 35 26 9 25
-Blackburn Rovers 17 7 4 6 25 25 0 25
-West Ham 17 6 6 5 38 25 13 24
-Wrexham 17 5 7 5 20 21 -1 22
-Charlton Athletic 17 5 5 7 18 25 -7 20
-Bristol City 17 5 4 8 17 27 -10 19
+Norwich City 18 8 2 8 36 27 9 26
+Portsmouth 18 7 5 6 22 20 2 26
+Wrexham 18 6 7 5 21 21 0 25
+Bolton Wanderers 18 6 3 9 26 35 -9 21
+Charlton Athletic 18 5 5 8 18 26 -8 20
+Bristol City 18 5 4 9 17 28 -11 19
 Cardiff City 17 4 6 7 28 33 -5 18
-Millwall 17 5 3 9 24 30 -6 18
-Bolton Wanderers 17 5 3 9 22 33 -11 18
-Watford 17 4 3 10 13 28 -15 15
-Lincoln City 17 4 3 10 15 31 -16 15
-Preston North End 17 3 3 11 18 31 -13 12
-Burnley 17 1 8 8 24 35 -11 11
-Derby County 17 2 4 11 14 35 -21 10
+Millwall 18 5 3 10 24 31 -7 18
+Watford 18 4 4 10 13 28 -15 16
+Lincoln City 18 4 4 10 15 31 -16 16
+Burnley 18 2 8 8 25 35 -10 14
+Preston North End 18 3 4 11 19 32 -13 13
+Derby County 18 2 5 11 14 35 -21 11
