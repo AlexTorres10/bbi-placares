@@ -2463,6 +2463,15 @@ def render_stats_mode():
 
     st.divider()
 
+    # ── Copiar para Claude ────────────────────────────────────────────────
+    _copy_key = f'claude_copy_text_{liga_key}'
+    if st.button("📋 Copiar para Claude", key=f"btn_copiar_claude_{liga_key}"):
+        st.session_state[_copy_key] = _build_claude_text(liga_label, liga_key, liga_str, data)
+
+    if _copy_key in st.session_state:
+        st.code(st.session_state[_copy_key], language=None)
+        st.divider()
+
     # ── Tabelas Mandante / Visitante ──────────────────────────────────────
     import pandas as _pd_tables
     _ht = data.get('home_table_full')
@@ -2497,15 +2506,6 @@ def render_stats_mode():
                 column_config=_col_cfg,
                 width='stretch',
             )
-        st.divider()
-
-    # ── Copiar para Claude ────────────────────────────────────────────────
-    _copy_key = f'claude_copy_text_{liga_key}'
-    if st.button("📋 Copiar para Claude", key=f"btn_copiar_claude_{liga_key}"):
-        st.session_state[_copy_key] = _build_claude_text(liga_label, liga_key, liga_str, data)
-
-    if _copy_key in st.session_state:
-        st.code(st.session_state[_copy_key], language=None)
         st.divider()
 
     # ── Insights gerais ────────────────────────────────────────────────────
