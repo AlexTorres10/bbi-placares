@@ -1860,280 +1860,286 @@
     }
   },
   "Championship": {
-    "last_game_date": "2026-11-04",
-    "updated_at": "2026-11-04T23:33:40",
+    "last_game_date": "2026-11-29",
+    "updated_at": "2026-11-29T10:12:23",
     "data": {
       "insights": [
-        "Birmingham City não perde em casa há 7 meses.",
-        "Birmingham City está na 3ª vitória seguida em casa!",
-        "Birmingham City venceu 6 dos últimos 8 jogos. Boa fase!",
-        "Birmingham City sofreu apenas 1 derrotas nos últimos 8 jogos.",
-        "Blackburn Rovers só venceu um jogo fora de casa na temporada.",
-        "Bolton Wanderers está na 3ª derrota seguida em casa!",
-        "Bolton Wanderers perdeu 5 dos últimos 6 jogos em casa.",
-        "Bolton Wanderers venceu apenas 1 dos últimos 6 jogos em casa.",
-        "Bolton Wanderers sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa.",
-        "Bristol City está na 3ª derrota seguida em casa!",
-        "Bristol City venceu apenas 1 dos últimos 5 jogos em casa.",
-        "Bristol City sofreu apenas 1 derrotas nos últimos 7 jogos fora de casa.",
+        "Birmingham City venceu 7 dos últimos 10 jogos. Boa fase!",
+        "Birmingham City perdeu em casa depois de 8 jogos sem derrota em casa.",
+        "Blackburn Rovers venceu 5 dos últimos 6 jogos em casa. Boa fase!",
+        "Blackburn Rovers sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
+        "Bolton Wanderers está há 5 jogos sem vencer em casa.",
+        "Bolton Wanderers venceu apenas 1 dos últimos 8 jogos em casa.",
+        "Bolton Wanderers sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa.",
+        "Bristol City está há 5 jogos sem vencer.",
+        "Bristol City está há 5 jogos sem vencer em casa.",
+        "Bristol City venceu apenas 1 dos últimos 10 jogos.",
+        "Bristol City venceu apenas 1 dos últimos 7 jogos em casa.",
+        "Bristol City venceu apenas 1 dos últimos 6 jogos fora de casa.",
         "Burnley não vence em casa há 13 meses.",
-        "Burnley está há 5 jogos sem vencer.",
-        "Burnley só venceu um jogo na temporada inteira.",
-        "Burnley só venceu um jogo fora de casa na temporada.",
-        "Cardiff City não perde em casa há 8 meses.",
+        "Burnley voltou a vencer depois de 8 jogos sem vitória.",
         "Cardiff City não vence fora de casa há 7 meses.",
-        "Cardiff City perdeu 5 dos últimos 6 jogos fora de casa.",
-        "Charlton Athletic está na 4ª derrota seguida!",
-        "Charlton Athletic está há 11 jogos sem vencer.",
-        "Charlton Athletic está há 5 jogos sem vencer em casa.",
-        "Charlton Athletic está há 6 jogos sem vencer fora de casa.",
-        "Charlton Athletic perdeu 5 dos últimos 7 jogos.",
-        "Charlton Athletic venceu apenas 1 dos últimos 12 jogos.",
-        "Charlton Athletic venceu apenas 1 dos últimos 6 jogos em casa.",
+        "Cardiff City está na 3ª derrota seguida!",
+        "Cardiff City está na 3ª derrota seguida fora de casa!",
+        "Cardiff City sofreu apenas 1 derrotas nos últimos 9 jogos em casa.",
+        "Cardiff City perdeu 7 dos últimos 8 jogos fora de casa.",
+        "Charlton Athletic está na 4ª derrota seguida fora de casa!",
+        "Charlton Athletic está há 8 jogos sem vencer fora de casa.",
+        "Charlton Athletic perdeu 6 dos últimos 8 jogos.",
+        "Charlton Athletic perdeu 6 dos últimos 7 jogos fora de casa.",
         "Charlton Athletic só venceu um jogo fora de casa na temporada.",
-        "Derby County não vence em casa há 7 meses.",
-        "Derby County está há 10 jogos sem vencer.",
-        "Derby County está há 5 jogos sem vencer fora de casa.",
-        "Derby County perdeu 7 dos últimos 10 jogos.",
-        "Derby County só venceu um jogo na temporada inteira.",
-        "Derby County perdeu 5 dos últimos 6 jogos em casa.",
+        "Derby County está na 3ª derrota seguida fora de casa!",
+        "Derby County está há 7 jogos sem vencer fora de casa.",
+        "Derby County venceu apenas 1 dos últimos 14 jogos.",
+        "Derby County só venceu um jogo em casa na temporada.",
         "Derby County só venceu um jogo fora de casa na temporada.",
-        "Lincoln City perdeu 5 dos últimos 7 jogos.",
-        "Lincoln City venceu apenas 1 dos últimos 7 jogos.",
+        "Lincoln City está na 3ª derrota seguida fora de casa!",
+        "Lincoln City está há 6 jogos sem vencer.",
+        "Lincoln City está há 5 jogos sem vencer fora de casa.",
+        "Lincoln City perdeu 8 dos últimos 11 jogos.",
+        "Lincoln City venceu apenas 1 dos últimos 11 jogos.",
         "Lincoln City só venceu um jogo em casa na temporada.",
+        "Lincoln City venceu apenas 1 dos últimos 6 jogos fora de casa.",
         "Middlesbrough não perde em casa há 7 meses.",
-        "Middlesbrough perdeu depois de 11 jogos sem derrota.",
-        "Middlesbrough venceu 5 dos 7 jogos em casa na temporada. Boa fase!",
-        "Middlesbrough perdeu fora de casa depois de 5 jogos sem derrota fora de casa.",
-        "Millwall sofreu apenas 1 derrotas nos últimos 5 jogos em casa.",
-        "Millwall venceu apenas 1 dos últimos 6 jogos fora de casa.",
-        "Norwich City está na 3ª vitória seguida!",
-        "Portsmouth está na 3ª vitória seguida em casa!",
-        "Portsmouth está invicto há 6 jogos.",
-        "Portsmouth está invicto há 5 jogos em casa.",
-        "Portsmouth sofreu apenas 1 derrotas nos últimos 10 jogos.",
-        "Portsmouth sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
-        "Portsmouth venceu apenas 1 dos últimos 6 jogos fora de casa.",
-        "Portsmouth sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa.",
-        "Preston North End está na 3ª derrota seguida fora de casa!",
-        "Preston North End está há 9 jogos sem vencer.",
-        "Preston North End está há 7 jogos sem vencer fora de casa.",
-        "Preston North End perdeu 11 dos 14 jogos da temporada.",
-        "Preston North End só venceu um jogo na temporada inteira.",
-        "Preston North End perdeu 5 dos 7 jogos em casa na temporada.",
-        "Preston North End só venceu um jogo em casa na temporada.",
-        "Preston North End perdeu 6 dos 7 jogos fora de casa na temporada.",
-        "Preston North End não venceu nenhum dos últimos 7 jogos fora de casa.",
-        "Queens Park Rangers está há 5 jogos sem vencer fora de casa.",
-        "Queens Park Rangers sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
-        "Queens Park Rangers venceu apenas 1 dos últimos 6 jogos fora de casa.",
+        "Middlesbrough está na 3ª vitória seguida em casa!",
+        "Millwall está na 5ª derrota seguida!",
+        "Millwall está na 4ª derrota seguida fora de casa!",
+        "Millwall perdeu 6 dos últimos 7 jogos.",
+        "Millwall venceu apenas 1 dos últimos 9 jogos.",
+        "Millwall venceu apenas 1 dos últimos 6 jogos em casa.",
+        "Millwall venceu apenas 1 dos últimos 8 jogos fora de casa.",
+        "Norwich City está invicto há 7 jogos.",
+        "Norwich City venceu 5 dos últimos 7 jogos. Boa fase!",
+        "Norwich City sofreu apenas 1 derrotas nos últimos 8 jogos.",
+        "Norwich City sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa.",
+        "Portsmouth sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
+        "Portsmouth perdeu fora de casa depois de 4 jogos sem derrota fora de casa.",
+        "Preston North End venceu apenas 1 dos últimos 6 jogos em casa.",
+        "Preston North End só venceu um jogo fora de casa na temporada.",
+        "Queens Park Rangers está invicto há 5 jogos.",
+        "Queens Park Rangers está invicto há 6 jogos em casa.",
+        "Queens Park Rangers sofreu apenas 1 derrotas nos últimos 7 jogos.",
+        "Queens Park Rangers sofreu apenas 1 derrotas nos últimos 9 jogos em casa.",
+        "Queens Park Rangers venceu apenas 1 dos últimos 7 jogos fora de casa.",
+        "Sheffield United está invicto há 5 jogos em casa.",
+        "Sheffield United sofreu apenas 1 derrotas nos últimos 8 jogos.",
+        "Sheffield United sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
         "Southampton não perde em casa há 10 meses.",
-        "Southampton está invicto há 6 jogos.",
-        "Southampton sofreu apenas 1 derrotas nos últimos 13 jogos.",
-        "Southampton venceu 6 dos 7 jogos em casa na temporada. Boa fase!",
-        "Southampton sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa.",
-        "Stoke City está na 4ª vitória seguida fora de casa!",
-        "Stoke City está invicto há 5 jogos fora de casa.",
-        "Stoke City venceu 6 dos últimos 8 jogos. Boa fase!",
-        "Stoke City sofreu apenas 1 derrotas nos últimos 11 jogos.",
-        "Stoke City sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
-        "Stoke City sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa.",
-        "Swansea City sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
+        "Southampton está na 3ª vitória seguida em casa!",
+        "Southampton sofreu apenas 1 derrotas nos últimos 10 jogos.",
+        "Southampton venceu 8 dos 9 jogos em casa na temporada. Boa fase!",
+        "Southampton sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa.",
+        "Stoke City está na 3ª vitória seguida em casa!",
+        "Stoke City perdeu depois de 7 jogos sem derrota.",
+        "Stoke City venceu 6 dos últimos 8 jogos em casa. Boa fase!",
+        "Stoke City sofreu apenas 1 derrotas nos últimos 8 jogos em casa.",
+        "Stoke City perdeu fora de casa depois de 6 jogos sem derrota fora de casa.",
+        "Swansea City está na 4ª derrota seguida fora de casa!",
+        "Swansea City sofreu apenas 1 derrotas nos últimos 9 jogos em casa.",
+        "Swansea City venceu apenas 1 dos últimos 5 jogos fora de casa.",
         "Watford não vence fora de casa há 9 meses.",
-        "Watford está na 6ª derrota seguida fora de casa!",
-        "Watford perdeu 6 dos últimos 8 jogos.",
-        "West Bromwich está invicto há 5 jogos.",
-        "West Bromwich sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
-        "West Bromwich sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa.",
-        "West Ham não perdeu fora de casa na temporada inteira.",
-        "Wolverhampton está na 3ª vitória seguida!",
-        "Wolverhampton está invicto há 5 jogos.",
-        "Wolverhampton sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
-        "Wolverhampton sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa.",
-        "Wrexham está há 5 jogos sem vencer fora de casa.",
-        "Wrexham sofreu apenas 1 derrotas nos últimos 5 jogos em casa.",
-        "Wrexham só venceu um jogo fora de casa na temporada."
+        "Watford venceu apenas 1 dos últimos 7 jogos.",
+        "Watford perdeu 7 dos últimos 8 jogos fora de casa.",
+        "West Bromwich está invicto há 9 jogos.",
+        "West Bromwich está invicto há 5 jogos fora de casa.",
+        "West Bromwich sofreu apenas 1 derrotas nos últimos 10 jogos.",
+        "West Bromwich sofreu apenas 1 derrotas nos últimos 9 jogos em casa.",
+        "West Bromwich sofreu apenas 1 derrotas nos últimos 7 jogos fora de casa.",
+        "West Ham venceu em casa depois de 2 meses.",
+        "West Ham voltou a vencer depois de 6 jogos sem vitória.",
+        "Wolverhampton está na 4ª vitória seguida em casa!",
+        "Wolverhampton está invicto há 9 jogos.",
+        "Wolverhampton está invicto há 5 jogos em casa.",
+        "Wolverhampton venceu 5 dos últimos 7 jogos. Boa fase!",
+        "Wolverhampton sofreu apenas 1 derrotas nos últimos 10 jogos.",
+        "Wolverhampton sofreu apenas 1 derrotas nos últimos 9 jogos em casa.",
+        "Wolverhampton sofreu apenas 1 derrotas nos últimos 7 jogos fora de casa.",
+        "Wrexham está invicto há 5 jogos.",
+        "Wrexham sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
+        "Wrexham venceu apenas 1 dos últimos 7 jogos fora de casa."
       ],
       "team_insights": {
         "Birmingham City": [
-          "Birmingham City não perde em casa há 7 meses.",
-          "Birmingham City está na 3ª vitória seguida em casa!",
-          "Birmingham City somou 12 pontos nos últimos 5 jogos. Excelente fase!",
-          "Birmingham City somou 9 pontos nos últimos 3 jogos em casa. Ótimo!",
-          "Birmingham City venceu 6 dos últimos 8 jogos. Boa fase!",
-          "Birmingham City sofreu apenas 1 derrotas nos últimos 8 jogos."
+          "Birmingham City venceu 7 dos últimos 10 jogos. Boa fase!",
+          "Birmingham City perdeu em casa depois de 8 jogos sem derrota em casa."
         ],
         "Blackburn Rovers": [
-          "Blackburn Rovers só venceu um jogo fora de casa na temporada."
+          "Blackburn Rovers somou 10 pontos nos últimos 5 jogos. Excelente fase!",
+          "Blackburn Rovers venceu 5 dos últimos 6 jogos em casa. Boa fase!",
+          "Blackburn Rovers sofreu apenas 1 derrotas nos últimos 6 jogos em casa."
         ],
         "Bolton Wanderers": [
-          "Bolton Wanderers está na 3ª derrota seguida em casa!",
-          "Bolton Wanderers não pontuou nos últimos 3 jogos em casa.",
-          "Bolton Wanderers somou 7 pontos nos últimos 3 jogos fora de casa. Excelente!",
-          "Bolton Wanderers perdeu 5 dos últimos 6 jogos em casa.",
-          "Bolton Wanderers venceu apenas 1 dos últimos 6 jogos em casa.",
-          "Bolton Wanderers sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa."
+          "Bolton Wanderers está há 5 jogos sem vencer em casa.",
+          "Bolton Wanderers somou apenas 1 pontos nos últimos 3 jogos em casa.",
+          "Bolton Wanderers venceu apenas 1 dos últimos 8 jogos em casa.",
+          "Bolton Wanderers sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa."
         ],
         "Bristol City": [
-          "Bristol City está na 3ª derrota seguida em casa!",
-          "Bristol City não pontuou nos últimos 3 jogos em casa.",
-          "Bristol City venceu apenas 1 dos últimos 5 jogos em casa.",
-          "Bristol City sofreu apenas 1 derrotas nos últimos 7 jogos fora de casa."
+          "Bristol City está há 5 jogos sem vencer.",
+          "Bristol City está há 5 jogos sem vencer em casa.",
+          "Bristol City somou apenas 1 ponto nos últimos 5 jogos.",
+          "Bristol City somou apenas 1 pontos nos últimos 3 jogos em casa.",
+          "Bristol City venceu apenas 1 dos últimos 10 jogos.",
+          "Bristol City venceu apenas 1 dos últimos 7 jogos em casa.",
+          "Bristol City venceu apenas 1 dos últimos 6 jogos fora de casa."
         ],
         "Burnley": [
           "Burnley não vence em casa há 13 meses.",
-          "Burnley está há 5 jogos sem vencer.",
           "Burnley somou apenas 2 pontos nos últimos 3 jogos em casa.",
-          "Burnley só venceu um jogo na temporada inteira.",
-          "Burnley só venceu um jogo fora de casa na temporada."
+          "Burnley voltou a vencer depois de 8 jogos sem vitória."
         ],
         "Cardiff City": [
-          "Cardiff City não perde em casa há 8 meses.",
           "Cardiff City não vence fora de casa há 7 meses.",
-          "Cardiff City somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
-          "Cardiff City somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
-          "Cardiff City perdeu 5 dos últimos 6 jogos fora de casa."
+          "Cardiff City está na 3ª derrota seguida!",
+          "Cardiff City está na 3ª derrota seguida fora de casa!",
+          "Cardiff City não pontuou nos últimos 3 jogos fora de casa.",
+          "Cardiff City sofreu apenas 1 derrotas nos últimos 9 jogos em casa.",
+          "Cardiff City perdeu 7 dos últimos 8 jogos fora de casa."
         ],
         "Charlton Athletic": [
-          "Charlton Athletic está na 4ª derrota seguida!",
-          "Charlton Athletic está há 11 jogos sem vencer.",
-          "Charlton Athletic está há 5 jogos sem vencer em casa.",
-          "Charlton Athletic está há 6 jogos sem vencer fora de casa.",
-          "Charlton Athletic somou apenas 1 ponto nos últimos 5 jogos.",
-          "Charlton Athletic somou apenas 1 pontos nos últimos 3 jogos em casa.",
-          "Charlton Athletic somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
-          "Charlton Athletic perdeu 5 dos últimos 7 jogos.",
-          "Charlton Athletic venceu apenas 1 dos últimos 12 jogos.",
-          "Charlton Athletic venceu apenas 1 dos últimos 6 jogos em casa.",
+          "Charlton Athletic está na 4ª derrota seguida fora de casa!",
+          "Charlton Athletic está há 8 jogos sem vencer fora de casa.",
+          "Charlton Athletic não pontuou nos últimos 3 jogos fora de casa.",
+          "Charlton Athletic perdeu 6 dos últimos 8 jogos.",
+          "Charlton Athletic perdeu 6 dos últimos 7 jogos fora de casa.",
           "Charlton Athletic só venceu um jogo fora de casa na temporada."
         ],
         "Derby County": [
-          "Derby County não vence em casa há 7 meses.",
-          "Derby County está há 10 jogos sem vencer.",
-          "Derby County está há 5 jogos sem vencer fora de casa.",
-          "Derby County somou apenas 1 ponto nos últimos 5 jogos.",
-          "Derby County somou apenas 1 pontos nos últimos 3 jogos em casa.",
-          "Derby County somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
-          "Derby County perdeu 7 dos últimos 10 jogos.",
-          "Derby County só venceu um jogo na temporada inteira.",
-          "Derby County perdeu 5 dos últimos 6 jogos em casa.",
+          "Derby County está na 3ª derrota seguida fora de casa!",
+          "Derby County está há 7 jogos sem vencer fora de casa.",
+          "Derby County não pontuou nos últimos 3 jogos fora de casa.",
+          "Derby County venceu apenas 1 dos últimos 14 jogos.",
+          "Derby County só venceu um jogo em casa na temporada.",
           "Derby County só venceu um jogo fora de casa na temporada."
         ],
         "Lincoln City": [
-          "Lincoln City somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
-          "Lincoln City perdeu 5 dos últimos 7 jogos.",
-          "Lincoln City venceu apenas 1 dos últimos 7 jogos.",
-          "Lincoln City só venceu um jogo em casa na temporada."
+          "Lincoln City está na 3ª derrota seguida fora de casa!",
+          "Lincoln City está há 6 jogos sem vencer.",
+          "Lincoln City está há 5 jogos sem vencer fora de casa.",
+          "Lincoln City somou apenas 1 ponto nos últimos 5 jogos.",
+          "Lincoln City somou apenas 1 pontos nos últimos 3 jogos em casa.",
+          "Lincoln City não pontuou nos últimos 3 jogos fora de casa.",
+          "Lincoln City perdeu 8 dos últimos 11 jogos.",
+          "Lincoln City venceu apenas 1 dos últimos 11 jogos.",
+          "Lincoln City só venceu um jogo em casa na temporada.",
+          "Lincoln City venceu apenas 1 dos últimos 6 jogos fora de casa."
         ],
         "Middlesbrough": [
           "Middlesbrough não perde em casa há 7 meses.",
-          "Middlesbrough somou 10 pontos nos últimos 5 jogos. Excelente fase!",
-          "Middlesbrough somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
-          "Middlesbrough perdeu depois de 11 jogos sem derrota.",
-          "Middlesbrough venceu 5 dos 7 jogos em casa na temporada. Boa fase!",
-          "Middlesbrough perdeu fora de casa depois de 5 jogos sem derrota fora de casa."
+          "Middlesbrough está na 3ª vitória seguida em casa!",
+          "Middlesbrough somou 9 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Middlesbrough somou apenas 1 pontos nos últimos 3 jogos fora de casa."
         ],
         "Millwall": [
-          "Millwall sofreu apenas 1 derrotas nos últimos 5 jogos em casa.",
-          "Millwall venceu apenas 1 dos últimos 6 jogos fora de casa."
+          "Millwall está na 5ª derrota seguida!",
+          "Millwall está na 4ª derrota seguida fora de casa!",
+          "Millwall não pontuou nos últimos 5 jogos.",
+          "Millwall não pontuou nos últimos 3 jogos fora de casa.",
+          "Millwall perdeu 6 dos últimos 7 jogos.",
+          "Millwall venceu apenas 1 dos últimos 9 jogos.",
+          "Millwall venceu apenas 1 dos últimos 6 jogos em casa.",
+          "Millwall venceu apenas 1 dos últimos 8 jogos fora de casa."
         ],
         "Norwich City": [
-          "Norwich City está na 3ª vitória seguida!"
+          "Norwich City está invicto há 7 jogos.",
+          "Norwich City somou 11 pontos nos últimos 5 jogos. Excelente fase!",
+          "Norwich City somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Norwich City somou 7 pontos nos últimos 3 jogos fora de casa. Excelente!",
+          "Norwich City venceu 5 dos últimos 7 jogos. Boa fase!",
+          "Norwich City sofreu apenas 1 derrotas nos últimos 8 jogos.",
+          "Norwich City sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa."
         ],
         "Portsmouth": [
-          "Portsmouth está na 3ª vitória seguida em casa!",
-          "Portsmouth está invicto há 6 jogos.",
-          "Portsmouth está invicto há 5 jogos em casa.",
-          "Portsmouth somou 11 pontos nos últimos 5 jogos. Excelente fase!",
-          "Portsmouth somou 9 pontos nos últimos 3 jogos em casa. Ótimo!",
-          "Portsmouth sofreu apenas 1 derrotas nos últimos 10 jogos.",
-          "Portsmouth sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
-          "Portsmouth venceu apenas 1 dos últimos 6 jogos fora de casa.",
-          "Portsmouth sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa."
+          "Portsmouth somou apenas 2 pontos nos últimos 3 jogos fora de casa.",
+          "Portsmouth sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
+          "Portsmouth perdeu fora de casa depois de 4 jogos sem derrota fora de casa."
         ],
         "Preston North End": [
-          "Preston North End está na 3ª derrota seguida fora de casa!",
-          "Preston North End está há 9 jogos sem vencer.",
-          "Preston North End está há 7 jogos sem vencer fora de casa.",
-          "Preston North End somou apenas 1 ponto nos últimos 5 jogos.",
-          "Preston North End somou apenas 1 pontos nos últimos 3 jogos em casa.",
-          "Preston North End não pontuou nos últimos 3 jogos fora de casa.",
-          "Preston North End perdeu 11 dos 14 jogos da temporada.",
-          "Preston North End só venceu um jogo na temporada inteira.",
-          "Preston North End perdeu 5 dos 7 jogos em casa na temporada.",
-          "Preston North End só venceu um jogo em casa na temporada.",
-          "Preston North End perdeu 6 dos 7 jogos fora de casa na temporada.",
-          "Preston North End não venceu nenhum dos últimos 7 jogos fora de casa."
+          "Preston North End venceu apenas 1 dos últimos 6 jogos em casa.",
+          "Preston North End só venceu um jogo fora de casa na temporada."
         ],
         "Queens Park Rangers": [
-          "Queens Park Rangers está há 5 jogos sem vencer fora de casa.",
-          "Queens Park Rangers somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
-          "Queens Park Rangers somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
-          "Queens Park Rangers sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
-          "Queens Park Rangers venceu apenas 1 dos últimos 6 jogos fora de casa."
+          "Queens Park Rangers está invicto há 5 jogos.",
+          "Queens Park Rangers está invicto há 6 jogos em casa.",
+          "Queens Park Rangers sofreu apenas 1 derrotas nos últimos 7 jogos.",
+          "Queens Park Rangers sofreu apenas 1 derrotas nos últimos 9 jogos em casa.",
+          "Queens Park Rangers venceu apenas 1 dos últimos 7 jogos fora de casa."
         ],
         "Sheffield United": [
-          "Sheffield United somou 10 pontos nos últimos 5 jogos. Excelente fase!",
-          "Sheffield United somou 7 pontos nos últimos 3 jogos em casa. Ótimo!"
+          "Sheffield United está invicto há 5 jogos em casa.",
+          "Sheffield United somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Sheffield United sofreu apenas 1 derrotas nos últimos 8 jogos.",
+          "Sheffield United sofreu apenas 1 derrotas nos últimos 6 jogos em casa."
         ],
         "Southampton": [
           "Southampton não perde em casa há 10 meses.",
-          "Southampton está invicto há 6 jogos.",
-          "Southampton somou 11 pontos nos últimos 5 jogos. Excelente fase!",
-          "Southampton somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
-          "Southampton somou 7 pontos nos últimos 3 jogos fora de casa. Excelente!",
-          "Southampton sofreu apenas 1 derrotas nos últimos 13 jogos.",
-          "Southampton venceu 6 dos 7 jogos em casa na temporada. Boa fase!",
-          "Southampton sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa."
+          "Southampton está na 3ª vitória seguida em casa!",
+          "Southampton somou 9 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Southampton somou apenas 2 pontos nos últimos 3 jogos fora de casa.",
+          "Southampton sofreu apenas 1 derrotas nos últimos 10 jogos.",
+          "Southampton venceu 8 dos 9 jogos em casa na temporada. Boa fase!",
+          "Southampton sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa."
         ],
         "Stoke City": [
-          "Stoke City está na 4ª vitória seguida fora de casa!",
-          "Stoke City está invicto há 5 jogos fora de casa.",
-          "Stoke City somou 10 pontos nos últimos 5 jogos. Excelente fase!",
-          "Stoke City somou 9 pontos nos últimos 3 jogos fora de casa. Excelente!",
-          "Stoke City venceu 6 dos últimos 8 jogos. Boa fase!",
-          "Stoke City sofreu apenas 1 derrotas nos últimos 11 jogos.",
-          "Stoke City sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
-          "Stoke City sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa."
+          "Stoke City está na 3ª vitória seguida em casa!",
+          "Stoke City somou 12 pontos nos últimos 5 jogos. Excelente fase!",
+          "Stoke City somou 9 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Stoke City perdeu depois de 7 jogos sem derrota.",
+          "Stoke City venceu 6 dos últimos 8 jogos em casa. Boa fase!",
+          "Stoke City sofreu apenas 1 derrotas nos últimos 8 jogos em casa.",
+          "Stoke City perdeu fora de casa depois de 6 jogos sem derrota fora de casa."
         ],
         "Swansea City": [
-          "Swansea City sofreu apenas 1 derrotas nos últimos 7 jogos em casa."
+          "Swansea City está na 4ª derrota seguida fora de casa!",
+          "Swansea City somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Swansea City não pontuou nos últimos 3 jogos fora de casa.",
+          "Swansea City sofreu apenas 1 derrotas nos últimos 9 jogos em casa.",
+          "Swansea City venceu apenas 1 dos últimos 5 jogos fora de casa."
         ],
         "Watford": [
           "Watford não vence fora de casa há 9 meses.",
-          "Watford está na 6ª derrota seguida fora de casa!",
-          "Watford não pontuou nos últimos 3 jogos fora de casa.",
-          "Watford perdeu 6 dos últimos 8 jogos."
+          "Watford somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
+          "Watford venceu apenas 1 dos últimos 7 jogos.",
+          "Watford perdeu 7 dos últimos 8 jogos fora de casa."
         ],
         "West Bromwich": [
-          "West Bromwich está invicto há 5 jogos.",
+          "West Bromwich está invicto há 9 jogos.",
+          "West Bromwich está invicto há 5 jogos fora de casa.",
           "West Bromwich somou 11 pontos nos últimos 5 jogos. Excelente fase!",
+          "West Bromwich somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
           "West Bromwich somou 7 pontos nos últimos 3 jogos fora de casa. Excelente!",
-          "West Bromwich sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
-          "West Bromwich sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa."
+          "West Bromwich sofreu apenas 1 derrotas nos últimos 10 jogos.",
+          "West Bromwich sofreu apenas 1 derrotas nos últimos 9 jogos em casa.",
+          "West Bromwich sofreu apenas 1 derrotas nos últimos 7 jogos fora de casa."
         ],
         "West Ham": [
-          "West Ham somou apenas 1 pontos nos últimos 3 jogos em casa.",
-          "West Ham somou 7 pontos nos últimos 3 jogos fora de casa. Excelente!",
-          "West Ham não perdeu fora de casa na temporada inteira."
+          "West Ham venceu em casa depois de 2 meses.",
+          "West Ham somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
+          "West Ham voltou a vencer depois de 6 jogos sem vitória."
         ],
         "Wolverhampton": [
-          "Wolverhampton está na 3ª vitória seguida!",
-          "Wolverhampton está invicto há 5 jogos.",
-          "Wolverhampton somou 13 pontos nos últimos 5 jogos. Excelente fase!",
-          "Wolverhampton somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
-          "Wolverhampton sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
-          "Wolverhampton sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa."
+          "Wolverhampton está na 4ª vitória seguida em casa!",
+          "Wolverhampton está invicto há 9 jogos.",
+          "Wolverhampton está invicto há 5 jogos em casa.",
+          "Wolverhampton somou 11 pontos nos últimos 5 jogos. Excelente fase!",
+          "Wolverhampton somou 9 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Wolverhampton venceu 5 dos últimos 7 jogos. Boa fase!",
+          "Wolverhampton sofreu apenas 1 derrotas nos últimos 10 jogos.",
+          "Wolverhampton sofreu apenas 1 derrotas nos últimos 9 jogos em casa.",
+          "Wolverhampton sofreu apenas 1 derrotas nos últimos 7 jogos fora de casa."
         ],
         "Wrexham": [
-          "Wrexham está há 5 jogos sem vencer fora de casa.",
-          "Wrexham somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
-          "Wrexham sofreu apenas 1 derrotas nos últimos 5 jogos em casa.",
-          "Wrexham só venceu um jogo fora de casa na temporada."
+          "Wrexham está invicto há 5 jogos.",
+          "Wrexham somou 11 pontos nos últimos 5 jogos. Excelente fase!",
+          "Wrexham somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Wrexham sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
+          "Wrexham venceu apenas 1 dos últimos 7 jogos fora de casa."
         ]
       },
       "team_rankings": {
-        "Birmingham City": [],
+        "Birmingham City": [
+          "Birmingham City é o 2º melhor visitante!"
+        ],
         "Blackburn Rovers": [],
         "Bolton Wanderers": [],
         "Bristol City": [],
@@ -2141,43 +2147,42 @@
           "Burnley é o 3º pior mandante!"
         ],
         "Cardiff City": [
-          "Cardiff City é o 3º pior visitante!"
+          "Cardiff City é o pior visitante!"
         ],
-        "Charlton Athletic": [],
+        "Charlton Athletic": [
+          "Charlton Athletic é o 3º pior visitante!"
+        ],
         "Derby County": [
           "Derby County é o pior mandante!"
         ],
-        "Lincoln City": [],
+        "Lincoln City": [
+          "Lincoln City é o 2º pior mandante!"
+        ],
         "Middlesbrough": [
           "Middlesbrough é o 2º melhor mandante!"
         ],
         "Millwall": [],
         "Norwich City": [],
         "Portsmouth": [],
-        "Preston North End": [
-          "Preston North End é o 2º pior mandante!",
-          "Preston North End é o 2º pior visitante!"
-        ],
+        "Preston North End": [],
         "Queens Park Rangers": [],
         "Sheffield United": [],
         "Southampton": [
           "Southampton é o melhor mandante!"
         ],
-        "Stoke City": [],
-        "Swansea City": [
-          "Swansea City é o 3º melhor mandante!"
+        "Stoke City": [
+          "Stoke City é o 3º melhor visitante!"
         ],
+        "Swansea City": [],
         "Watford": [
-          "Watford é o pior visitante!"
+          "Watford é o 2º pior visitante!"
         ],
         "West Bromwich": [
           "West Bromwich é o melhor visitante!"
         ],
-        "West Ham": [
-          "West Ham é o 3º melhor visitante!"
-        ],
+        "West Ham": [],
         "Wolverhampton": [
-          "Wolverhampton é o 2º melhor visitante!"
+          "Wolverhampton é o 3º melhor mandante!"
         ],
         "Wrexham": []
       },
@@ -2210,693 +2215,693 @@
       "home_table_full": [
         {
           "Time": "Southampton",
-          "J": 7,
-          "V": 6,
+          "J": 9,
+          "V": 8,
           "E": 1,
           "D": 0,
-          "Pts": 19
+          "Pts": 25
         },
         {
           "Time": "Middlesbrough",
-          "J": 7,
-          "V": 5,
+          "J": 9,
+          "V": 7,
           "E": 2,
           "D": 0,
-          "Pts": 17
-        },
-        {
-          "Time": "Swansea City",
-          "J": 7,
-          "V": 4,
-          "E": 2,
-          "D": 1,
-          "Pts": 14
+          "Pts": 23
         },
         {
           "Time": "Wolverhampton",
-          "J": 7,
-          "V": 4,
+          "J": 9,
+          "V": 6,
           "E": 2,
           "D": 1,
+          "Pts": 20
+        },
+        {
+          "Time": "Stoke City",
+          "J": 9,
+          "V": 6,
+          "E": 1,
+          "D": 2,
+          "Pts": 19
+        },
+        {
+          "Time": "Blackburn Rovers",
+          "J": 9,
+          "V": 6,
+          "E": 0,
+          "D": 3,
+          "Pts": 18
+        },
+        {
+          "Time": "Swansea City",
+          "J": 9,
+          "V": 5,
+          "E": 3,
+          "D": 1,
+          "Pts": 18
+        },
+        {
+          "Time": "West Bromwich",
+          "J": 9,
+          "V": 5,
+          "E": 3,
+          "D": 1,
+          "Pts": 18
+        },
+        {
+          "Time": "Portsmouth",
+          "J": 9,
+          "V": 5,
+          "E": 1,
+          "D": 3,
+          "Pts": 16
+        },
+        {
+          "Time": "Queens Park Rangers",
+          "J": 9,
+          "V": 4,
+          "E": 4,
+          "D": 1,
+          "Pts": 16
+        },
+        {
+          "Time": "Birmingham City",
+          "J": 9,
+          "V": 4,
+          "E": 4,
+          "D": 1,
+          "Pts": 16
+        },
+        {
+          "Time": "Cardiff City",
+          "J": 9,
+          "V": 4,
+          "E": 4,
+          "D": 1,
+          "Pts": 16
+        },
+        {
+          "Time": "Wrexham",
+          "J": 9,
+          "V": 4,
+          "E": 3,
+          "D": 2,
+          "Pts": 15
+        },
+        {
+          "Time": "Sheffield United",
+          "J": 9,
+          "V": 4,
+          "E": 3,
+          "D": 2,
+          "Pts": 15
+        },
+        {
+          "Time": "Charlton Athletic",
+          "J": 9,
+          "V": 4,
+          "E": 3,
+          "D": 2,
+          "Pts": 15
+        },
+        {
+          "Time": "West Ham",
+          "J": 9,
+          "V": 4,
+          "E": 2,
+          "D": 3,
           "Pts": 14
         },
         {
           "Time": "Watford",
-          "J": 7,
+          "J": 9,
           "V": 4,
-          "E": 1,
-          "D": 2,
-          "Pts": 13
-        },
-        {
-          "Time": "Cardiff City",
-          "J": 7,
-          "V": 3,
-          "E": 4,
-          "D": 0,
-          "Pts": 13
-        },
-        {
-          "Time": "Portsmouth",
-          "J": 7,
-          "V": 4,
-          "E": 1,
-          "D": 2,
-          "Pts": 13
-        },
-        {
-          "Time": "Stoke City",
-          "J": 7,
-          "V": 4,
-          "E": 1,
-          "D": 2,
-          "Pts": 13
-        },
-        {
-          "Time": "Birmingham City",
-          "J": 7,
-          "V": 3,
-          "E": 4,
-          "D": 0,
-          "Pts": 13
-        },
-        {
-          "Time": "Blackburn Rovers",
-          "J": 7,
-          "V": 4,
-          "E": 0,
+          "E": 2,
           "D": 3,
-          "Pts": 12
-        },
-        {
-          "Time": "Queens Park Rangers",
-          "J": 7,
-          "V": 3,
-          "E": 3,
-          "D": 1,
-          "Pts": 12
-        },
-        {
-          "Time": "West Bromwich",
-          "J": 7,
-          "V": 3,
-          "E": 3,
-          "D": 1,
-          "Pts": 12
-        },
-        {
-          "Time": "Sheffield United",
-          "J": 7,
-          "V": 3,
-          "E": 2,
-          "D": 2,
-          "Pts": 11
-        },
-        {
-          "Time": "Millwall",
-          "J": 7,
-          "V": 3,
-          "E": 2,
-          "D": 2,
-          "Pts": 11
-        },
-        {
-          "Time": "Wrexham",
-          "J": 7,
-          "V": 3,
-          "E": 2,
-          "D": 2,
-          "Pts": 11
-        },
-        {
-          "Time": "West Ham",
-          "J": 7,
-          "V": 3,
-          "E": 1,
-          "D": 3,
-          "Pts": 10
+          "Pts": 14
         },
         {
           "Time": "Norwich City",
-          "J": 7,
-          "V": 3,
-          "E": 0,
+          "J": 9,
+          "V": 4,
+          "E": 1,
           "D": 4,
-          "Pts": 9
+          "Pts": 13
         },
         {
-          "Time": "Charlton Athletic",
-          "J": 7,
-          "V": 2,
-          "E": 3,
-          "D": 2,
-          "Pts": 9
+          "Time": "Millwall",
+          "J": 9,
+          "V": 3,
+          "E": 2,
+          "D": 4,
+          "Pts": 11
         },
         {
-          "Time": "Bolton Wanderers",
-          "J": 7,
+          "Time": "Preston North End",
+          "J": 9,
           "V": 2,
-          "E": 0,
+          "E": 2,
           "D": 5,
-          "Pts": 6
+          "Pts": 8
         },
         {
           "Time": "Bristol City",
-          "J": 7,
+          "J": 9,
           "V": 2,
-          "E": 0,
-          "D": 5,
+          "E": 1,
+          "D": 6,
+          "Pts": 7
+        },
+        {
+          "Time": "Bolton Wanderers",
+          "J": 9,
+          "V": 2,
+          "E": 1,
+          "D": 6,
+          "Pts": 7
+        },
+        {
+          "Time": "Burnley",
+          "J": 9,
+          "V": 0,
+          "E": 6,
+          "D": 3,
           "Pts": 6
         },
         {
           "Time": "Lincoln City",
-          "J": 7,
+          "J": 9,
           "V": 1,
-          "E": 2,
-          "D": 4,
-          "Pts": 5
-        },
-        {
-          "Time": "Burnley",
-          "J": 7,
-          "V": 0,
-          "E": 5,
-          "D": 2,
-          "Pts": 5
-        },
-        {
-          "Time": "Preston North End",
-          "J": 7,
-          "V": 1,
-          "E": 1,
+          "E": 3,
           "D": 5,
-          "Pts": 4
+          "Pts": 6
         },
         {
           "Time": "Derby County",
-          "J": 7,
-          "V": 0,
-          "E": 2,
+          "J": 9,
+          "V": 1,
+          "E": 3,
           "D": 5,
-          "Pts": 2
+          "Pts": 6
         }
       ],
       "away_table_full": [
         {
           "Time": "West Bromwich",
-          "J": 7,
-          "V": 4,
-          "E": 1,
+          "J": 9,
+          "V": 5,
+          "E": 2,
           "D": 2,
-          "Pts": 13
-        },
-        {
-          "Time": "Wolverhampton",
-          "J": 7,
-          "V": 4,
-          "E": 1,
-          "D": 2,
-          "Pts": 13
-        },
-        {
-          "Time": "West Ham",
-          "J": 7,
-          "V": 3,
-          "E": 4,
-          "D": 0,
-          "Pts": 13
+          "Pts": 17
         },
         {
           "Time": "Birmingham City",
-          "J": 7,
-          "V": 4,
+          "J": 9,
+          "V": 5,
           "E": 1,
+          "D": 3,
+          "Pts": 16
+        },
+        {
+          "Time": "Stoke City",
+          "J": 9,
+          "V": 5,
+          "E": 1,
+          "D": 3,
+          "Pts": 16
+        },
+        {
+          "Time": "Wolverhampton",
+          "J": 9,
+          "V": 4,
+          "E": 3,
+          "D": 2,
+          "Pts": 15
+        },
+        {
+          "Time": "Bolton Wanderers",
+          "J": 9,
+          "V": 4,
+          "E": 2,
+          "D": 3,
+          "Pts": 14
+        },
+        {
+          "Time": "West Ham",
+          "J": 9,
+          "V": 3,
+          "E": 4,
           "D": 2,
           "Pts": 13
         },
         {
-          "Time": "Stoke City",
-          "J": 7,
+          "Time": "Queens Park Rangers",
+          "J": 9,
+          "V": 3,
+          "E": 4,
+          "D": 2,
+          "Pts": 13
+        },
+        {
+          "Time": "Norwich City",
+          "J": 9,
           "V": 4,
           "E": 1,
-          "D": 2,
+          "D": 4,
           "Pts": 13
         },
         {
           "Time": "Swansea City",
-          "J": 7,
+          "J": 9,
           "V": 4,
           "E": 0,
+          "D": 5,
+          "Pts": 12
+        },
+        {
+          "Time": "Middlesbrough",
+          "J": 9,
+          "V": 3,
+          "E": 3,
+          "D": 3,
+          "Pts": 12
+        },
+        {
+          "Time": "Sheffield United",
+          "J": 9,
+          "V": 3,
+          "E": 3,
           "D": 3,
           "Pts": 12
         },
         {
           "Time": "Bristol City",
-          "J": 7,
+          "J": 9,
           "V": 3,
           "E": 3,
-          "D": 1,
+          "D": 3,
           "Pts": 12
         },
         {
-          "Time": "Middlesbrough",
-          "J": 7,
-          "V": 3,
-          "E": 2,
-          "D": 2,
-          "Pts": 11
-        },
-        {
-          "Time": "Bolton Wanderers",
-          "J": 7,
-          "V": 3,
-          "E": 2,
-          "D": 2,
-          "Pts": 11
-        },
-        {
-          "Time": "Sheffield United",
-          "J": 7,
-          "V": 3,
-          "E": 2,
-          "D": 2,
-          "Pts": 11
-        },
-        {
           "Time": "Lincoln City",
-          "J": 7,
+          "J": 9,
           "V": 3,
           "E": 1,
+          "D": 5,
+          "Pts": 10
+        },
+        {
+          "Time": "Portsmouth",
+          "J": 9,
+          "V": 2,
+          "E": 4,
           "D": 3,
           "Pts": 10
         },
         {
-          "Time": "Norwich City",
-          "J": 7,
-          "V": 3,
-          "E": 0,
-          "D": 4,
-          "Pts": 9
-        },
-        {
-          "Time": "Queens Park Rangers",
-          "J": 7,
-          "V": 2,
-          "E": 3,
-          "D": 2,
-          "Pts": 9
-        },
-        {
-          "Time": "Portsmouth",
-          "J": 7,
-          "V": 2,
-          "E": 3,
-          "D": 2,
-          "Pts": 9
-        },
-        {
           "Time": "Southampton",
-          "J": 7,
+          "J": 9,
           "V": 2,
-          "E": 3,
-          "D": 2,
-          "Pts": 9
-        },
-        {
-          "Time": "Millwall",
-          "J": 7,
-          "V": 2,
-          "E": 1,
-          "D": 4,
-          "Pts": 7
+          "E": 4,
+          "D": 3,
+          "Pts": 10
         },
         {
           "Time": "Blackburn Rovers",
-          "J": 7,
-          "V": 1,
-          "E": 3,
+          "J": 9,
+          "V": 2,
+          "E": 4,
           "D": 3,
-          "Pts": 6
+          "Pts": 10
         },
         {
           "Time": "Wrexham",
-          "J": 7,
-          "V": 1,
-          "E": 3,
+          "J": 9,
+          "V": 2,
+          "E": 4,
           "D": 3,
-          "Pts": 6
+          "Pts": 10
         },
         {
           "Time": "Burnley",
-          "J": 7,
-          "V": 1,
+          "J": 9,
+          "V": 2,
           "E": 2,
-          "D": 4,
-          "Pts": 5
+          "D": 5,
+          "Pts": 8
+        },
+        {
+          "Time": "Millwall",
+          "J": 9,
+          "V": 2,
+          "E": 1,
+          "D": 6,
+          "Pts": 7
         },
         {
           "Time": "Derby County",
-          "J": 7,
+          "J": 9,
           "V": 1,
           "E": 2,
-          "D": 4,
+          "D": 6,
+          "Pts": 5
+        },
+        {
+          "Time": "Preston North End",
+          "J": 9,
+          "V": 1,
+          "E": 2,
+          "D": 6,
           "Pts": 5
         },
         {
           "Time": "Charlton Athletic",
-          "J": 7,
+          "J": 9,
           "V": 1,
           "E": 2,
-          "D": 4,
+          "D": 6,
           "Pts": 5
         },
         {
-          "Time": "Cardiff City",
-          "J": 7,
+          "Time": "Watford",
+          "J": 9,
           "V": 0,
           "E": 2,
-          "D": 5,
+          "D": 7,
           "Pts": 2
         },
         {
-          "Time": "Preston North End",
-          "J": 7,
+          "Time": "Cardiff City",
+          "J": 9,
           "V": 0,
-          "E": 1,
-          "D": 6,
-          "Pts": 1
-        },
-        {
-          "Time": "Watford",
-          "J": 7,
-          "V": 0,
-          "E": 1,
-          "D": 6,
-          "Pts": 1
+          "E": 2,
+          "D": 7,
+          "Pts": 2
         }
       ],
       "last_n_games_data": {
         "Birmingham City": [
-          "V",
+          "D",
           "V",
           "D",
           "V",
           "V",
           "V",
-          "E",
-          "V",
           "D",
-          "E"
+          "V",
+          "V",
+          "V"
         ],
         "Blackburn Rovers": [
-          "D",
-          "D",
-          "V",
-          "D",
           "V",
           "V",
           "E",
           "V",
           "D",
-          "D"
+          "D",
+          "V",
+          "D",
+          "V",
+          "V"
         ],
         "Bolton Wanderers": [
           "V",
           "D",
+          "E",
+          "D",
+          "V",
+          "D",
           "D",
           "E",
           "V",
-          "D",
-          "V",
-          "V",
-          "D",
           "D"
         ],
         "Bristol City": [
           "D",
+          "E",
+          "D",
+          "D",
+          "D",
           "V",
           "E",
           "D",
           "D",
-          "E",
-          "V",
-          "D",
-          "D",
-          "V"
+          "E"
         ],
         "Burnley": [
-          "E",
-          "E",
-          "D",
-          "D",
-          "E",
           "V",
+          "D",
           "E",
           "D",
           "E",
-          "D"
+          "E",
+          "D",
+          "D",
+          "E",
+          "V"
         ],
         "Cardiff City": [
+          "D",
+          "D",
+          "D",
+          "V",
           "E",
           "D",
           "V",
           "E",
           "V",
-          "D",
-          "V",
-          "D",
-          "E",
           "D"
         ],
         "Charlton Athletic": [
           "D",
+          "V",
+          "D",
+          "V",
+          "D",
           "D",
           "D",
           "D",
           "E",
-          "E",
-          "D",
-          "E",
-          "E",
-          "D"
+          "E"
         ],
         "Derby County": [
+          "E",
+          "D",
+          "D",
+          "V",
           "D",
           "D",
           "E",
           "D",
           "D",
-          "E",
-          "E",
-          "D",
-          "D",
-          "D"
+          "E"
         ],
         "Lincoln City": [
+          "E",
+          "D",
+          "D",
+          "D",
           "D",
           "D",
           "V",
           "E",
           "D",
-          "D",
-          "D",
-          "V",
-          "V",
-          "E"
+          "D"
         ],
         "Middlesbrough": [
           "D",
           "V",
           "V",
           "E",
+          "D",
           "V",
           "V",
-          "E",
           "E",
           "V",
           "V"
         ],
         "Millwall": [
           "D",
+          "D",
+          "D",
+          "D",
+          "D",
           "V",
           "D",
-          "E",
-          "D",
-          "V",
-          "E",
           "E",
           "D",
           "V"
         ],
         "Norwich City": [
+          "E",
+          "E",
           "V",
           "V",
           "V",
-          "D",
-          "D",
-          "D",
-          "D",
-          "D",
           "V",
-          "V"
+          "V",
+          "D",
+          "D",
+          "D"
         ],
         "Portsmouth": [
-          "V",
-          "E",
-          "V",
-          "E",
-          "V",
-          "V",
           "D",
+          "V",
           "E",
+          "D",
+          "V",
           "E",
+          "V",
+          "E",
+          "V",
           "V"
         ],
         "Preston North End": [
+          "E",
+          "V",
+          "E",
+          "V",
           "D",
           "D",
           "E",
           "D",
           "D",
-          "D",
-          "E",
-          "D",
-          "D",
-          "V"
+          "D"
         ],
         "Queens Park Rangers": [
           "E",
+          "E",
+          "V",
+          "V",
+          "E",
           "D",
           "V",
           "D",
-          "V",
-          "E",
-          "E",
-          "E",
-          "E",
-          "D"
-        ],
-        "Sheffield United": [
-          "V",
-          "V",
-          "E",
-          "V",
-          "D",
-          "V",
-          "D",
-          "D",
-          "V",
-          "D"
-        ],
-        "Southampton": [
-          "E",
-          "V",
-          "V",
-          "E",
-          "V",
-          "V",
-          "D",
-          "V",
           "V",
           "E"
         ],
-        "Stoke City": [
-          "V",
-          "V",
+        "Sheffield United": [
+          "E",
           "E",
           "V",
           "D",
           "V",
           "V",
+          "E",
+          "V",
+          "D",
+          "V"
+        ],
+        "Southampton": [
           "V",
           "E",
+          "V",
+          "D",
+          "E",
+          "V",
+          "V",
+          "E",
+          "V",
+          "V"
+        ],
+        "Stoke City": [
+          "D",
+          "V",
+          "V",
+          "V",
+          "V",
+          "V",
+          "E",
+          "V",
+          "D",
           "V"
         ],
         "Swansea City": [
+          "V",
+          "D",
+          "E",
+          "D",
           "D",
           "V",
           "D",
           "D",
           "V",
-          "V",
-          "V",
-          "V",
-          "D",
-          "E"
+          "V"
         ],
         "Watford": [
+          "E",
+          "D",
+          "D",
+          "E",
           "V",
           "D",
           "D",
           "V",
           "D",
-          "D",
-          "D",
-          "D",
-          "V",
           "D"
         ],
         "West Bromwich": [
+          "V",
+          "V",
           "E",
           "V",
           "E",
           "V",
-          "V",
-          "D",
-          "D",
           "E",
           "V",
-          "V"
+          "V",
+          "D"
         ],
         "West Ham": [
+          "V",
+          "D",
           "E",
           "D",
-          "D",
-          "V",
-          "V",
           "E",
-          "E",
-          "V",
-          "V",
-          "V"
-        ],
-        "Wolverhampton": [
-          "V",
-          "V",
-          "V",
-          "E",
-          "V",
           "D",
           "D",
           "V",
           "V",
           "E"
         ],
+        "Wolverhampton": [
+          "E",
+          "V",
+          "V",
+          "E",
+          "V",
+          "V",
+          "V",
+          "E",
+          "V",
+          "D"
+        ],
         "Wrexham": [
           "V",
+          "E",
+          "V",
+          "E",
+          "V",
           "D",
           "D",
           "V",
           "D",
-          "E",
-          "V",
-          "D",
-          "E",
           "E"
         ]
       },
       "best_home": "Southampton",
       "worst_home": "Derby County",
       "best_away": "West Bromwich",
-      "worst_away": "Watford",
+      "worst_away": "Cardiff City",
       "best_attack_team": "West Ham",
-      "best_attack_gols": 36,
-      "worst_attack_team": "Charlton Athletic, Derby County",
-      "worst_attack_gols": 11,
-      "best_defense_team": "Birmingham City",
-      "best_defense_gols": 13,
-      "worst_defense_team": "Preston North End",
-      "worst_defense_gols": 30
+      "best_attack_gols": 39,
+      "worst_attack_team": "Watford",
+      "worst_attack_gols": 13,
+      "best_defense_team": "Southampton",
+      "best_defense_gols": 16,
+      "worst_defense_team": "Cardiff City",
+      "worst_defense_gols": 36
     }
   },
   "League One": {
