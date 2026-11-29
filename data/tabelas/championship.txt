@@ -4,19 +4,19 @@ West Bromwich 18 10 5 3 29 18 11 35
 Stoke City 18 11 2 5 27 20 7 35
 Birmingham City 18 9 5 4 32 19 13 32
 Southampton 18 10 5 3 34 16 18 31
+Swansea City 18 9 3 6 28 22 6 30
 Queens Park Rangers 18 7 8 3 27 20 7 29
 Blackburn Rovers 18 8 4 6 26 25 1 28
 West Ham 18 7 6 5 39 25 14 27
 Sheffield United 18 7 6 5 27 21 6 27
-Swansea City 17 8 3 6 25 22 3 27
 Norwich City 18 8 2 8 36 27 9 26
 Portsmouth 18 7 5 6 22 20 2 26
 Wrexham 18 6 7 5 21 21 0 25
 Bolton Wanderers 18 6 3 9 26 35 -9 21
 Charlton Athletic 18 5 5 8 18 26 -8 20
 Bristol City 18 5 4 9 17 28 -11 19
-Cardiff City 17 4 6 7 28 33 -5 18
 Millwall 18 5 3 10 24 31 -7 18
+Cardiff City 18 4 6 8 28 36 -8 18
 Watford 18 4 4 10 13 28 -15 16
 Lincoln City 18 4 4 10 15 31 -16 16
 Burnley 18 2 8 8 25 35 -10 14
