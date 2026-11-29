@@ -823,6 +823,27 @@ def is_already_in_historico(home_team: str, away_team: str, liga_str: str,
     return False
 
 
+def _pull_remote_data(paths: list) -> Optional[str]:
+    """Baixa do GitHub as versões mais recentes dos arquivos e sobrescreve as
+    cópias locais. Evita que um clone local desatualizado (sem resultados já
+    commitados) seja enviado de volta e apague linhas do remoto.
+    Retorna None em sucesso (ou se não há credenciais) e uma mensagem de erro
+    caso contrário — nesse caso o chamador deve abortar a publicação."""
+    if 'GITHUB_TOKEN' not in st.secrets or 'GITHUB_REPO' not in st.secrets:
+        return None
+    gh = GitHubHandler(token=st.secrets['GITHUB_TOKEN'], repo=st.secrets['GITHUB_REPO'])
+    fetched = {}
+    for path in paths:
+        content, _sha = gh.get_file(path)
+        if content is None:
+            return f"Não foi possível baixar {path} do GitHub."
+        fetched[path] = content
+    for path, content in fetched.items():
+        with open(path, 'w', encoding='utf-8', newline='') as f:
+            f.write(content)
+    return None
+
+
 def _append_to_historico(resultados: list, data_rodada, liga_str: str) -> dict:
     """
     Adiciona resultados finalizados a data/historico.csv.
@@ -1378,6 +1399,12 @@ def render_table_mode():
                     _errors = []
 
                     with st.spinner("Processando..."):
+
+                        # ── PASSO 0: Sincronizar arquivos locais com o GitHub ────────
+                        _sync_err = _pull_remote_data(["data/historico.csv", "data/posicoes.csv"])
+                        if _sync_err:
+                            st.error(f"❌ {_sync_err} Nada foi publicado.")
+                            st.stop()
 
                         # ── PASSO 1: Salvar histórico local ──────────────────────────
                         # Must run BEFORE fechar rodada so that detect_matchdays
@@ -2871,9 +2898,22 @@ if modo == "🔢 Gerar Placar":
                     _abort_pg = False
                     _steps_pg = []
 
+                    # Passo 0: Sincronizar arquivos locais com o GitHub
+                    _liga_key_sync = {v: k for k, v in LIGA_DISPLAY_NAMES.items()}.get(_liga_str_pg)
+                    _sync_err_pg = _pull_remote_data([
+                        "data/historico.csv", "data/posicoes.csv",
+                        f"data/tabelas/{_liga_key_sync}.txt",
+                    ])
+                    if _sync_err_pg:
+                        st.error(f"❌ {_sync_err_pg} Nada foi publicado.")
+                        _abort_pg = True
+
                     # Passo 1: Salvar no histórico
-                    _hist_pg = _append_to_historico([_result_pg], date.today(), _liga_str_pg)
-                    if _hist_pg['added'] == 0 and not _hist_pg['conflicts']:
+                    _hist_pg = (_append_to_historico([_result_pg], date.today(), _liga_str_pg)
+                                if not _abort_pg else {'added': 0, 'conflicts': []})
+                    if _abort_pg:
+                        pass
+                    elif _hist_pg['added'] == 0 and not _hist_pg['conflicts']:
                         st.warning("⚠️ Resultado já existe no histórico.")
                         _abort_pg = True
                     elif _hist_pg['conflicts']:
