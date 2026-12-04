@@ -1015,215 +1015,256 @@
     }
   },
   "Premier League": {
-    "last_game_date": "2026-11-23",
-    "updated_at": "2026-11-24T22:46:26",
+    "last_game_date": "2026-12-03",
+    "updated_at": "2026-12-04T03:07:56",
     "data": {
       "insights": [
-        "Arsenal não perde em casa há 7 meses.",
-        "Arsenal está na 5ª vitória seguida em casa!",
-        "Arsenal está invicto há 6 jogos.",
-        "Arsenal venceu 9 dos 11 jogos da temporada. Boa fase!",
-        "Arsenal sofreu apenas 1 derrotas em todos os seus 11 jogos.",
-        "Arsenal sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa.",
-        "Aston Villa está invicto há 7 jogos.",
-        "Aston Villa sofreu apenas 1 derrotas nos últimos 9 jogos.",
-        "Aston Villa só venceu um jogo em casa na temporada.",
-        "Aston Villa sofreu apenas 1 derrotas nos últimos 5 jogos em casa.",
-        "Aston Villa sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa.",
-        "Bournemouth está na 5ª vitória seguida!",
-        "Bournemouth está na 3ª vitória seguida em casa!",
-        "Bournemouth venceu 5 dos últimos 7 jogos. Boa fase!",
-        "Bournemouth sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
-        "Brentford não vence fora de casa há 9 meses.",
-        "Brentford sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
-        "Brentford sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa.",
-        "Brighton está na 3ª vitória seguida em casa!",
-        "Brighton venceu 6 dos últimos 8 jogos. Boa fase!",
-        "Brighton não perdeu em casa na temporada inteira.",
+        "Arsenal não perde em casa há 8 meses.",
+        "Arsenal está invicto há 8 jogos.",
+        "Arsenal sofreu apenas 1 derrotas em todos os seus 13 jogos.",
+        "Arsenal venceu 5 dos 6 jogos em casa na temporada. Boa fase!",
+        "Arsenal sofreu apenas 1 derrotas nos últimos 7 jogos fora de casa.",
+        "Aston Villa venceu depois de 2 meses.",
+        "Aston Villa venceu em casa depois de 2 meses.",
+        "Aston Villa está invicto há 9 jogos.",
+        "Aston Villa está invicto há 5 jogos em casa.",
+        "Aston Villa está invicto há 5 jogos fora de casa.",
+        "Aston Villa sofreu apenas 1 derrotas nos últimos 11 jogos.",
+        "Aston Villa sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
+        "Aston Villa sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa.",
+        "Bournemouth está na 3ª vitória seguida fora de casa!",
+        "Bournemouth está invicto há 7 jogos.",
+        "Bournemouth venceu 6 dos últimos 7 jogos. Boa fase!",
+        "Bournemouth sofreu apenas 1 derrotas nos últimos 8 jogos.",
+        "Bournemouth sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
+        "Bournemouth sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa.",
+        "Brentford sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
+        "Brentford só venceu um jogo fora de casa na temporada.",
+        "Brentford sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa.",
+        "Brighton sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
+        "Chelsea venceu depois de 2 meses.",
+        "Chelsea venceu em casa depois de 2 meses.",
+        "Chelsea venceu apenas 1 dos últimos 5 jogos fora de casa.",
+        "Coventry City está na 3ª vitória seguida em casa!",
+        "Coventry City está na 3ª derrota seguida fora de casa!",
+        "Coventry City sofreu apenas 1 derrotas nos últimos 5 jogos em casa.",
+        "Coventry City perdeu 5 dos 6 jogos fora de casa na temporada.",
         "Coventry City só venceu um jogo fora de casa na temporada.",
-        "Crystal Palace está na 5ª derrota seguida!",
-        "Crystal Palace está na 3ª derrota seguida fora de casa!",
-        "Crystal Palace perdeu 6 dos últimos 8 jogos.",
-        "Crystal Palace venceu apenas 1 dos últimos 8 jogos.",
+        "Crystal Palace está na 7ª derrota seguida!",
+        "Crystal Palace está na 3ª derrota seguida em casa!",
+        "Crystal Palace está na 4ª derrota seguida fora de casa!",
+        "Crystal Palace está há 5 jogos sem vencer fora de casa.",
+        "Crystal Palace venceu apenas 1 dos últimos 10 jogos.",
+        "Crystal Palace perdeu 5 dos 6 jogos em casa na temporada.",
         "Crystal Palace só venceu um jogo em casa na temporada.",
         "Crystal Palace só venceu um jogo fora de casa na temporada.",
-        "Everton sofreu apenas 1 derrotas nos últimos 5 jogos em casa.",
+        "Everton sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
         "Everton só venceu um jogo fora de casa na temporada.",
-        "Fulham está invicto há 5 jogos.",
-        "Fulham sofreu apenas 1 derrotas nos últimos 8 jogos.",
+        "Fulham está há 5 jogos sem vencer.",
+        "Fulham sofreu apenas 1 derrotas nos últimos 7 jogos.",
         "Fulham só venceu um jogo em casa na temporada.",
         "Fulham só venceu um jogo fora de casa na temporada.",
-        "Fulham sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa.",
-        "Hull City venceu depois de 3 meses.",
-        "Hull City venceu em casa depois de 3 meses.",
-        "Hull City não perde em casa há 8 meses.",
-        "Hull City está na 3ª derrota seguida fora de casa!",
-        "Hull City só venceu um jogo fora de casa na temporada.",
-        "Ipswich Town está há 5 jogos sem vencer.",
-        "Ipswich Town venceu apenas 1 dos últimos 7 jogos.",
+        "Fulham sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa.",
+        "Hull City não perde em casa há 9 meses.",
+        "Hull City venceu apenas 1 dos últimos 6 jogos em casa.",
+        "Hull City venceu apenas 1 dos últimos 5 jogos fora de casa.",
+        "Ipswich Town está há 7 jogos sem vencer.",
+        "Ipswich Town está há 5 jogos sem vencer fora de casa.",
+        "Ipswich Town venceu apenas 1 dos últimos 9 jogos.",
+        "Ipswich Town venceu apenas 1 dos últimos 5 jogos em casa.",
         "Ipswich Town só venceu um jogo fora de casa na temporada.",
-        "Leeds United não perde em casa há 8 meses.",
-        "Leeds United venceu fora de casa depois de 3 meses.",
-        "Liverpool está na 4ª vitória seguida fora de casa!",
+        "Leeds United não perde em casa há 9 meses.",
+        "Leeds United venceu apenas 1 dos últimos 6 jogos fora de casa.",
         "Liverpool venceu 5 dos últimos 7 jogos. Boa fase!",
+        "Liverpool sofreu apenas 1 derrotas nos últimos 7 jogos.",
         "Liverpool não perdeu fora de casa na temporada inteira.",
-        "Manchester City sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
-        "Manchester United está há 9 jogos sem vencer.",
-        "Manchester United está há 6 jogos sem vencer fora de casa.",
+        "Manchester City venceu depois de 2 meses.",
+        "Manchester City venceu em casa depois de 2 meses.",
+        "Manchester City venceu 5 dos 7 jogos em casa na temporada. Boa fase!",
+        "Manchester City sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
+        "Manchester United está na 3ª derrota seguida!",
+        "Manchester United está na 3ª derrota seguida fora de casa!",
+        "Manchester United está há 11 jogos sem vencer.",
+        "Manchester United está há 5 jogos sem vencer em casa.",
+        "Manchester United está há 7 jogos sem vencer fora de casa.",
+        "Manchester United perdeu 5 dos últimos 7 jogos.",
         "Manchester United só venceu um jogo na temporada inteira.",
         "Manchester United só venceu um jogo em casa na temporada.",
-        "Manchester United não venceu nenhum dos últimos 6 jogos fora de casa.",
-        "Newcastle United só venceu um jogo em casa na temporada.",
-        "Nottingham Forest perdeu 5 dos últimos 7 jogos.",
-        "Nottingham Forest venceu apenas 1 dos últimos 7 jogos.",
-        "Nottingham Forest só venceu um jogo em casa na temporada.",
+        "Newcastle United venceu em casa depois de 3 meses.",
+        "Nottingham Forest está há 5 jogos sem vencer fora de casa.",
         "Nottingham Forest só venceu um jogo fora de casa na temporada.",
-        "Sunderland está há 6 jogos sem vencer fora de casa.",
-        "Sunderland venceu apenas 1 dos últimos 9 jogos.",
-        "Sunderland não venceu nenhum dos últimos 6 jogos fora de casa.",
-        "Tottenham Hotspur está na 3ª vitória seguida em casa!",
-        "Tottenham Hotspur sofreu apenas 1 derrotas nos últimos 5 jogos em casa.",
-        "Tottenham Hotspur só venceu um jogo fora de casa na temporada."
+        "Sunderland está há 7 jogos sem vencer fora de casa.",
+        "Sunderland perdeu 7 dos últimos 10 jogos.",
+        "Sunderland venceu apenas 1 dos últimos 11 jogos.",
+        "Sunderland venceu apenas 1 dos últimos 5 jogos em casa.",
+        "Sunderland não venceu nenhum dos últimos 7 jogos fora de casa.",
+        "Tottenham Hotspur venceu 5 dos últimos 7 jogos. Boa fase!",
+        "Tottenham Hotspur sofreu apenas 1 derrotas nos últimos 8 jogos.",
+        "Tottenham Hotspur sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
+        "Tottenham Hotspur sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa."
       ],
       "team_insights": {
         "Arsenal": [
-          "Arsenal não perde em casa há 7 meses.",
-          "Arsenal está invicto há 6 jogos.",
-          "Arsenal somou 13 pontos nos últimos 5 jogos. Excelente fase!",
-          "Arsenal somou 9 pontos nos últimos 3 jogos em casa. Ótimo!",
-          "Arsenal somou 7 pontos nos últimos 3 jogos fora de casa. Excelente!",
-          "Arsenal venceu 9 dos 11 jogos da temporada. Boa fase!",
-          "Arsenal sofreu apenas 1 derrotas em todos os seus 11 jogos.",
-          "Arsenal sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa."
+          "Arsenal não perde em casa há 8 meses.",
+          "Arsenal está invicto há 8 jogos.",
+          "Arsenal somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Arsenal sofreu apenas 1 derrotas em todos os seus 13 jogos.",
+          "Arsenal venceu 5 dos 6 jogos em casa na temporada. Boa fase!",
+          "Arsenal sofreu apenas 1 derrotas nos últimos 7 jogos fora de casa."
         ],
         "Aston Villa": [
-          "Aston Villa está invicto há 7 jogos.",
-          "Aston Villa somou 7 pontos nos últimos 3 jogos fora de casa. Excelente!",
-          "Aston Villa sofreu apenas 1 derrotas nos últimos 9 jogos.",
-          "Aston Villa só venceu um jogo em casa na temporada.",
-          "Aston Villa sofreu apenas 1 derrotas nos últimos 5 jogos em casa.",
-          "Aston Villa sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa."
+          "Aston Villa venceu depois de 2 meses.",
+          "Aston Villa venceu em casa depois de 2 meses.",
+          "Aston Villa está invicto há 9 jogos.",
+          "Aston Villa está invicto há 5 jogos em casa.",
+          "Aston Villa está invicto há 5 jogos fora de casa.",
+          "Aston Villa sofreu apenas 1 derrotas nos últimos 11 jogos.",
+          "Aston Villa sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
+          "Aston Villa sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa."
         ],
         "Bournemouth": [
-          "Bournemouth está na 5ª vitória seguida!",
-          "Bournemouth está na 3ª vitória seguida em casa!",
-          "Bournemouth somou 15 pontos nos últimos 5 jogos. Excelente fase!",
-          "Bournemouth somou 9 pontos nos últimos 3 jogos em casa. Ótimo!",
-          "Bournemouth venceu 5 dos últimos 7 jogos. Boa fase!",
-          "Bournemouth sofreu apenas 1 derrotas nos últimos 6 jogos em casa."
+          "Bournemouth está na 3ª vitória seguida fora de casa!",
+          "Bournemouth está invicto há 7 jogos.",
+          "Bournemouth somou 13 pontos nos últimos 5 jogos. Excelente fase!",
+          "Bournemouth somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Bournemouth somou 9 pontos nos últimos 3 jogos fora de casa. Excelente!",
+          "Bournemouth venceu 6 dos últimos 7 jogos. Boa fase!",
+          "Bournemouth sofreu apenas 1 derrotas nos últimos 8 jogos.",
+          "Bournemouth sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
+          "Bournemouth sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa."
         ],
         "Brentford": [
-          "Brentford não vence fora de casa há 9 meses.",
-          "Brentford somou apenas 2 pontos nos últimos 3 jogos fora de casa.",
-          "Brentford sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
-          "Brentford sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa."
+          "Brentford somou 10 pontos nos últimos 5 jogos. Excelente fase!",
+          "Brentford somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Brentford sofreu apenas 1 derrotas nos últimos 7 jogos em casa.",
+          "Brentford só venceu um jogo fora de casa na temporada.",
+          "Brentford sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa."
         ],
         "Brighton": [
-          "Brighton está na 3ª vitória seguida em casa!",
-          "Brighton somou 9 pontos nos últimos 3 jogos em casa. Ótimo!",
-          "Brighton venceu 6 dos últimos 8 jogos. Boa fase!",
-          "Brighton não perdeu em casa na temporada inteira."
+          "Brighton sofreu apenas 1 derrotas nos últimos 6 jogos em casa."
         ],
-        "Chelsea": [],
+        "Chelsea": [
+          "Chelsea venceu depois de 2 meses.",
+          "Chelsea venceu em casa depois de 2 meses.",
+          "Chelsea venceu apenas 1 dos últimos 5 jogos fora de casa."
+        ],
         "Coventry City": [
+          "Coventry City está na 3ª vitória seguida em casa!",
+          "Coventry City está na 3ª derrota seguida fora de casa!",
+          "Coventry City somou 9 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Coventry City não pontuou nos últimos 3 jogos fora de casa.",
+          "Coventry City sofreu apenas 1 derrotas nos últimos 5 jogos em casa.",
+          "Coventry City perdeu 5 dos 6 jogos fora de casa na temporada.",
           "Coventry City só venceu um jogo fora de casa na temporada."
         ],
         "Crystal Palace": [
-          "Crystal Palace está na 5ª derrota seguida!",
-          "Crystal Palace está na 3ª derrota seguida fora de casa!",
-          "Crystal Palace não pontuou nos últimos 5 jogos.",
+          "Crystal Palace está na 7ª derrota seguida!",
+          "Crystal Palace está na 3ª derrota seguida em casa!",
+          "Crystal Palace está na 4ª derrota seguida fora de casa!",
+          "Crystal Palace está há 5 jogos sem vencer fora de casa.",
+          "Crystal Palace somou apenas 0 pontos nos últimos 5 jogos.",
+          "Crystal Palace não pontuou nos últimos 3 jogos em casa.",
           "Crystal Palace não pontuou nos últimos 3 jogos fora de casa.",
-          "Crystal Palace perdeu 6 dos últimos 8 jogos.",
-          "Crystal Palace venceu apenas 1 dos últimos 8 jogos.",
+          "Crystal Palace venceu apenas 1 dos últimos 10 jogos.",
+          "Crystal Palace perdeu 5 dos 6 jogos em casa na temporada.",
           "Crystal Palace só venceu um jogo em casa na temporada.",
           "Crystal Palace só venceu um jogo fora de casa na temporada."
         ],
         "Everton": [
-          "Everton sofreu apenas 1 derrotas nos últimos 5 jogos em casa.",
+          "Everton sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
           "Everton só venceu um jogo fora de casa na temporada."
         ],
         "Fulham": [
-          "Fulham está invicto há 5 jogos.",
-          "Fulham sofreu apenas 1 derrotas nos últimos 8 jogos.",
+          "Fulham está há 5 jogos sem vencer.",
+          "Fulham sofreu apenas 1 derrotas nos últimos 7 jogos.",
           "Fulham só venceu um jogo em casa na temporada.",
           "Fulham só venceu um jogo fora de casa na temporada.",
-          "Fulham sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa."
+          "Fulham sofreu apenas 1 derrotas nos últimos 6 jogos fora de casa."
         ],
         "Hull City": [
-          "Hull City venceu depois de 3 meses.",
-          "Hull City venceu em casa depois de 3 meses.",
-          "Hull City não perde em casa há 8 meses.",
-          "Hull City está na 3ª derrota seguida fora de casa!",
-          "Hull City não pontuou nos últimos 3 jogos fora de casa.",
-          "Hull City só venceu um jogo fora de casa na temporada."
+          "Hull City não perde em casa há 9 meses.",
+          "Hull City venceu apenas 1 dos últimos 6 jogos em casa.",
+          "Hull City venceu apenas 1 dos últimos 5 jogos fora de casa."
         ],
         "Ipswich Town": [
-          "Ipswich Town está há 5 jogos sem vencer.",
+          "Ipswich Town está há 7 jogos sem vencer.",
+          "Ipswich Town está há 5 jogos sem vencer fora de casa.",
           "Ipswich Town somou apenas 2 pontos nos últimos 5 jogos.",
+          "Ipswich Town somou apenas 2 pontos nos últimos 3 jogos em casa.",
           "Ipswich Town somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
-          "Ipswich Town venceu apenas 1 dos últimos 7 jogos.",
+          "Ipswich Town venceu apenas 1 dos últimos 9 jogos.",
+          "Ipswich Town venceu apenas 1 dos últimos 5 jogos em casa.",
           "Ipswich Town só venceu um jogo fora de casa na temporada."
         ],
         "Leeds United": [
-          "Leeds United não perde em casa há 8 meses.",
-          "Leeds United venceu fora de casa depois de 3 meses."
+          "Leeds United não perde em casa há 9 meses.",
+          "Leeds United somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Leeds United venceu apenas 1 dos últimos 6 jogos fora de casa."
         ],
         "Liverpool": [
-          "Liverpool está na 4ª vitória seguida fora de casa!",
-          "Liverpool somou 12 pontos nos últimos 5 jogos. Excelente fase!",
-          "Liverpool somou 9 pontos nos últimos 3 jogos fora de casa. Excelente!",
+          "Liverpool somou 10 pontos nos últimos 5 jogos. Excelente fase!",
+          "Liverpool somou 7 pontos nos últimos 3 jogos fora de casa. Excelente!",
           "Liverpool venceu 5 dos últimos 7 jogos. Boa fase!",
+          "Liverpool sofreu apenas 1 derrotas nos últimos 7 jogos.",
           "Liverpool não perdeu fora de casa na temporada inteira."
         ],
         "Manchester City": [
-          "Manchester City sofreu apenas 1 derrotas nos últimos 6 jogos em casa."
+          "Manchester City venceu depois de 2 meses.",
+          "Manchester City venceu em casa depois de 2 meses.",
+          "Manchester City somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
+          "Manchester City venceu 5 dos 7 jogos em casa na temporada. Boa fase!",
+          "Manchester City sofreu apenas 1 derrotas nos últimos 7 jogos em casa."
         ],
         "Manchester United": [
-          "Manchester United está há 9 jogos sem vencer.",
-          "Manchester United está há 6 jogos sem vencer fora de casa.",
-          "Manchester United somou apenas 2 pontos nos últimos 5 jogos.",
-          "Manchester United somou apenas 2 pontos nos últimos 3 jogos em casa.",
-          "Manchester United somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
+          "Manchester United está na 3ª derrota seguida!",
+          "Manchester United está na 3ª derrota seguida fora de casa!",
+          "Manchester United está há 11 jogos sem vencer.",
+          "Manchester United está há 5 jogos sem vencer em casa.",
+          "Manchester United está há 7 jogos sem vencer fora de casa.",
+          "Manchester United somou apenas 1 ponto nos últimos 5 jogos.",
+          "Manchester United somou apenas 1 pontos nos últimos 3 jogos em casa.",
+          "Manchester United não pontuou nos últimos 3 jogos fora de casa.",
+          "Manchester United perdeu 5 dos últimos 7 jogos.",
           "Manchester United só venceu um jogo na temporada inteira.",
-          "Manchester United só venceu um jogo em casa na temporada.",
-          "Manchester United não venceu nenhum dos últimos 6 jogos fora de casa."
+          "Manchester United só venceu um jogo em casa na temporada."
         ],
         "Newcastle United": [
-          "Newcastle United somou apenas 1 pontos nos últimos 3 jogos em casa.",
-          "Newcastle United só venceu um jogo em casa na temporada."
+          "Newcastle United venceu em casa depois de 3 meses.",
+          "Newcastle United somou 7 pontos nos últimos 3 jogos fora de casa. Excelente!"
         ],
         "Nottingham Forest": [
+          "Nottingham Forest está há 5 jogos sem vencer fora de casa.",
           "Nottingham Forest somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
-          "Nottingham Forest perdeu 5 dos últimos 7 jogos.",
-          "Nottingham Forest venceu apenas 1 dos últimos 7 jogos.",
-          "Nottingham Forest só venceu um jogo em casa na temporada.",
           "Nottingham Forest só venceu um jogo fora de casa na temporada."
         ],
         "Sunderland": [
-          "Sunderland está há 6 jogos sem vencer fora de casa.",
+          "Sunderland está há 7 jogos sem vencer fora de casa.",
           "Sunderland somou apenas 1 pontos nos últimos 3 jogos fora de casa.",
-          "Sunderland venceu apenas 1 dos últimos 9 jogos.",
-          "Sunderland não venceu nenhum dos últimos 6 jogos fora de casa."
+          "Sunderland perdeu 7 dos últimos 10 jogos.",
+          "Sunderland venceu apenas 1 dos últimos 11 jogos.",
+          "Sunderland venceu apenas 1 dos últimos 5 jogos em casa.",
+          "Sunderland não venceu nenhum dos últimos 7 jogos fora de casa."
         ],
         "Tottenham Hotspur": [
-          "Tottenham Hotspur está na 3ª vitória seguida em casa!",
-          "Tottenham Hotspur somou 12 pontos nos últimos 5 jogos. Excelente fase!",
-          "Tottenham Hotspur somou 9 pontos nos últimos 3 jogos em casa. Ótimo!",
-          "Tottenham Hotspur sofreu apenas 1 derrotas nos últimos 5 jogos em casa.",
-          "Tottenham Hotspur só venceu um jogo fora de casa na temporada."
+          "Tottenham Hotspur somou 10 pontos nos últimos 5 jogos. Excelente fase!",
+          "Tottenham Hotspur somou 7 pontos nos últimos 3 jogos em casa. Ótimo!",
+          "Tottenham Hotspur venceu 5 dos últimos 7 jogos. Boa fase!",
+          "Tottenham Hotspur sofreu apenas 1 derrotas nos últimos 8 jogos.",
+          "Tottenham Hotspur sofreu apenas 1 derrotas nos últimos 6 jogos em casa.",
+          "Tottenham Hotspur sofreu apenas 1 derrotas nos últimos 5 jogos fora de casa."
         ]
       },
       "team_rankings": {
         "Arsenal": [
           "Arsenal é o melhor mandante!",
-          "Arsenal é o melhor visitante!"
+          "Arsenal é o 2º melhor visitante!"
         ],
         "Aston Villa": [],
         "Bournemouth": [],
-        "Brentford": [],
-        "Brighton": [
-          "Brighton é o 3º melhor mandante!"
+        "Brentford": [
+          "Brentford é o 3º melhor mandante!"
         ],
+        "Brighton": [],
         "Chelsea": [],
         "Coventry City": [
           "Coventry City é o 2º pior visitante!"
@@ -1239,19 +1280,18 @@
         "Ipswich Town": [],
         "Leeds United": [],
         "Liverpool": [
-          "Liverpool é o 2º melhor visitante!"
+          "Liverpool é o melhor visitante!"
         ],
         "Manchester City": [
           "Manchester City é o 2º melhor mandante!",
           "Manchester City é o 3º melhor visitante!"
         ],
         "Manchester United": [
+          "Manchester United é o 2º pior mandante!",
           "Manchester United é o 3º pior visitante!"
         ],
         "Newcastle United": [],
-        "Nottingham Forest": [
-          "Nottingham Forest é o 2º pior mandante!"
-        ],
+        "Nottingham Forest": [],
         "Sunderland": [
           "Sunderland é o pior visitante!"
         ],
@@ -1282,30 +1322,30 @@
       "home_table_full": [
         {
           "Time": "Arsenal",
-          "J": 5,
+          "J": 6,
           "V": 5,
-          "E": 0,
+          "E": 1,
           "D": 0,
-          "Pts": 15
+          "Pts": 16
         },
         {
           "Time": "Manchester City",
-          "J": 6,
-          "V": 4,
+          "J": 7,
+          "V": 5,
           "E": 1,
           "D": 1,
-          "Pts": 13
-        },
-        {
-          "Time": "Brighton",
-          "J": 5,
-          "V": 4,
-          "E": 1,
-          "D": 0,
-          "Pts": 13
+          "Pts": 16
         },
         {
           "Time": "Brentford",
+          "J": 7,
+          "V": 4,
+          "E": 2,
+          "D": 1,
+          "Pts": 14
+        },
+        {
+          "Time": "Brighton",
           "J": 6,
           "V": 4,
           "E": 1,
@@ -1313,7 +1353,63 @@
           "Pts": 13
         },
         {
+          "Time": "Chelsea",
+          "J": 7,
+          "V": 4,
+          "E": 1,
+          "D": 2,
+          "Pts": 13
+        },
+        {
+          "Time": "Coventry City",
+          "J": 7,
+          "V": 4,
+          "E": 0,
+          "D": 3,
+          "Pts": 12
+        },
+        {
+          "Time": "Leeds United",
+          "J": 6,
+          "V": 3,
+          "E": 3,
+          "D": 0,
+          "Pts": 12
+        },
+        {
           "Time": "Bournemouth",
+          "J": 7,
+          "V": 3,
+          "E": 3,
+          "D": 1,
+          "Pts": 12
+        },
+        {
+          "Time": "Tottenham Hotspur",
+          "J": 7,
+          "V": 3,
+          "E": 2,
+          "D": 2,
+          "Pts": 11
+        },
+        {
+          "Time": "Hull City",
+          "J": 7,
+          "V": 2,
+          "E": 5,
+          "D": 0,
+          "Pts": 11
+        },
+        {
+          "Time": "Liverpool",
+          "J": 7,
+          "V": 3,
+          "E": 2,
+          "D": 2,
+          "Pts": 11
+        },
+        {
+          "Time": "Everton",
           "J": 6,
           "V": 3,
           "E": 2,
@@ -1321,55 +1417,23 @@
           "Pts": 11
         },
         {
-          "Time": "Chelsea",
-          "J": 6,
-          "V": 3,
-          "E": 1,
-          "D": 2,
-          "Pts": 10
-        },
-        {
-          "Time": "Hull City",
-          "J": 6,
-          "V": 2,
-          "E": 4,
-          "D": 0,
-          "Pts": 10
-        },
-        {
-          "Time": "Everton",
-          "J": 5,
-          "V": 3,
-          "E": 1,
-          "D": 1,
-          "Pts": 10
-        },
-        {
-          "Time": "Tottenham Hotspur",
-          "J": 6,
-          "V": 3,
-          "E": 1,
-          "D": 2,
-          "Pts": 10
-        },
-        {
-          "Time": "Leeds United",
-          "J": 5,
+          "Time": "Newcastle United",
+          "J": 7,
           "V": 2,
           "E": 3,
-          "D": 0,
+          "D": 2,
           "Pts": 9
         },
         {
-          "Time": "Coventry City",
-          "J": 6,
-          "V": 3,
-          "E": 0,
-          "D": 3,
+          "Time": "Aston Villa",
+          "J": 7,
+          "V": 2,
+          "E": 3,
+          "D": 2,
           "Pts": 9
         },
         {
-          "Time": "Liverpool",
+          "Time": "Ipswich Town",
           "J": 6,
           "V": 2,
           "E": 2,
@@ -1377,246 +1441,224 @@
           "Pts": 8
         },
         {
-          "Time": "Ipswich Town",
-          "J": 5,
+          "Time": "Nottingham Forest",
+          "J": 6,
           "V": 2,
           "E": 1,
-          "D": 2,
+          "D": 3,
           "Pts": 7
         },
         {
           "Time": "Sunderland",
-          "J": 5,
+          "J": 6,
           "V": 2,
           "E": 1,
-          "D": 2,
+          "D": 3,
           "Pts": 7
         },
         {
-          "Time": "Aston Villa",
+          "Time": "Fulham",
           "J": 6,
           "V": 1,
-          "E": 3,
-          "D": 2,
-          "Pts": 6
-        },
-        {
-          "Time": "Newcastle United",
-          "J": 6,
-          "V": 1,
-          "E": 3,
-          "D": 2,
-          "Pts": 6
+          "E": 2,
+          "D": 3,
+          "Pts": 5
         },
         {
           "Time": "Manchester United",
-          "J": 5,
+          "J": 6,
           "V": 1,
           "E": 2,
-          "D": 2,
-          "Pts": 5
-        },
-        {
-          "Time": "Fulham",
-          "J": 5,
-          "V": 1,
-          "E": 2,
-          "D": 2,
-          "Pts": 5
-        },
-        {
-          "Time": "Nottingham Forest",
-          "J": 5,
-          "V": 1,
-          "E": 1,
           "D": 3,
-          "Pts": 4
+          "Pts": 5
         },
         {
           "Time": "Crystal Palace",
-          "J": 5,
+          "J": 6,
           "V": 1,
           "E": 0,
-          "D": 4,
+          "D": 5,
           "Pts": 3
         }
       ],
       "away_table_full": [
         {
-          "Time": "Arsenal",
+          "Time": "Liverpool",
           "J": 6,
           "V": 4,
-          "E": 1,
-          "D": 1,
-          "Pts": 13
+          "E": 2,
+          "D": 0,
+          "Pts": 14
         },
         {
-          "Time": "Liverpool",
-          "J": 5,
+          "Time": "Arsenal",
+          "J": 7,
           "V": 4,
-          "E": 1,
-          "D": 0,
-          "Pts": 13
+          "E": 2,
+          "D": 1,
+          "Pts": 14
         },
         {
           "Time": "Manchester City",
-          "J": 5,
+          "J": 6,
           "V": 3,
-          "E": 0,
+          "E": 1,
           "D": 2,
-          "Pts": 9
+          "Pts": 10
+        },
+        {
+          "Time": "Bournemouth",
+          "J": 6,
+          "V": 3,
+          "E": 1,
+          "D": 2,
+          "Pts": 10
         },
         {
           "Time": "Brighton",
+          "J": 7,
+          "V": 3,
+          "E": 1,
+          "D": 3,
+          "Pts": 10
+        },
+        {
+          "Time": "Newcastle United",
           "J": 6,
           "V": 3,
-          "E": 0,
-          "D": 3,
-          "Pts": 9
+          "E": 1,
+          "D": 2,
+          "Pts": 10
         },
         {
           "Time": "Aston Villa",
-          "J": 5,
+          "J": 6,
+          "V": 2,
+          "E": 3,
+          "D": 1,
+          "Pts": 9
+        },
+        {
+          "Time": "Tottenham Hotspur",
+          "J": 6,
           "V": 2,
           "E": 2,
-          "D": 1,
+          "D": 2,
           "Pts": 8
         },
         {
           "Time": "Leeds United",
-          "J": 6,
+          "J": 7,
           "V": 2,
           "E": 2,
-          "D": 2,
+          "D": 3,
           "Pts": 8
         },
         {
-          "Time": "Newcastle United",
-          "J": 5,
-          "V": 2,
-          "E": 1,
-          "D": 2,
-          "Pts": 7
-        },
-        {
-          "Time": "Bournemouth",
-          "J": 5,
-          "V": 2,
-          "E": 1,
-          "D": 2,
+          "Time": "Brentford",
+          "J": 6,
+          "V": 1,
+          "E": 4,
+          "D": 1,
           "Pts": 7
         },
         {
           "Time": "Fulham",
-          "J": 6,
+          "J": 7,
           "V": 1,
-          "E": 3,
+          "E": 4,
           "D": 2,
-          "Pts": 6
+          "Pts": 7
+        },
+        {
+          "Time": "Hull City",
+          "J": 6,
+          "V": 2,
+          "E": 1,
+          "D": 3,
+          "Pts": 7
         },
         {
           "Time": "Everton",
-          "J": 6,
+          "J": 7,
           "V": 1,
           "E": 3,
-          "D": 2,
+          "D": 3,
           "Pts": 6
         },
         {
           "Time": "Chelsea",
-          "J": 5,
+          "J": 6,
           "V": 2,
           "E": 0,
-          "D": 3,
+          "D": 4,
           "Pts": 6
         },
         {
           "Time": "Nottingham Forest",
-          "J": 6,
+          "J": 7,
           "V": 1,
-          "E": 2,
+          "E": 3,
           "D": 3,
-          "Pts": 5
-        },
-        {
-          "Time": "Tottenham Hotspur",
-          "J": 5,
-          "V": 1,
-          "E": 2,
-          "D": 2,
-          "Pts": 5
-        },
-        {
-          "Time": "Brentford",
-          "J": 5,
-          "V": 0,
-          "E": 4,
-          "D": 1,
-          "Pts": 4
+          "Pts": 6
         },
         {
           "Time": "Crystal Palace",
-          "J": 6,
+          "J": 7,
           "V": 1,
           "E": 1,
-          "D": 4,
-          "Pts": 4
-        },
-        {
-          "Time": "Hull City",
-          "J": 5,
-          "V": 1,
-          "E": 1,
-          "D": 3,
+          "D": 5,
           "Pts": 4
         },
         {
           "Time": "Ipswich Town",
-          "J": 6,
+          "J": 7,
           "V": 1,
           "E": 1,
-          "D": 4,
+          "D": 5,
           "Pts": 4
         },
         {
           "Time": "Manchester United",
-          "J": 6,
+          "J": 7,
           "V": 0,
           "E": 3,
-          "D": 3,
+          "D": 4,
           "Pts": 3
         },
         {
           "Time": "Coventry City",
-          "J": 5,
+          "J": 6,
           "V": 1,
           "E": 0,
-          "D": 4,
+          "D": 5,
           "Pts": 3
         },
         {
           "Time": "Sunderland",
-          "J": 6,
+          "J": 7,
           "V": 0,
           "E": 2,
-          "D": 4,
+          "D": 5,
           "Pts": 2
         }
       ],
       "last_n_games_data": {
         "Arsenal": [
           "E",
+          "E",
+          "E",
           "V",
           "V",
           "V",
           "V",
           "V",
           "D",
-          "V",
-          "V",
           "V"
         ],
         "Aston Villa": [
+          "V",
+          "E",
           "E",
           "E",
           "E",
@@ -1624,11 +1666,11 @@
           "V",
           "E",
           "V",
-          "D",
-          "E",
           "D"
         ],
         "Bournemouth": [
+          "E",
+          "V",
           "V",
           "V",
           "V",
@@ -1636,11 +1678,11 @@
           "V",
           "D",
           "D",
-          "E",
-          "E",
           "E"
         ],
         "Brentford": [
+          "E",
+          "V",
           "V",
           "D",
           "V",
@@ -1648,23 +1690,23 @@
           "D",
           "E",
           "V",
-          "E",
-          "E",
           "E"
         ],
         "Brighton": [
-          "D",
-          "V",
-          "V",
-          "D",
-          "V",
-          "V",
-          "V",
-          "V",
           "E",
-          "D"
+          "D",
+          "D",
+          "V",
+          "V",
+          "D",
+          "V",
+          "V",
+          "V",
+          "V"
         ],
         "Chelsea": [
+          "V",
+          "D",
           "D",
           "D",
           "V",
@@ -1672,20 +1714,18 @@
           "V",
           "V",
           "D",
-          "E",
-          "D",
-          "V"
+          "E"
         ],
         "Coventry City": [
           "V",
           "D",
           "V",
           "D",
-          "D",
-          "V",
           "V",
           "D",
           "D",
+          "V",
+          "V",
           "D"
         ],
         "Crystal Palace": [
@@ -1694,91 +1734,91 @@
           "D",
           "D",
           "D",
-          "V",
-          "E",
+          "D",
           "D",
           "V",
+          "E",
           "D"
         ],
         "Everton": [
           "D",
+          "E",
+          "D",
           "V",
           "V",
           "D",
           "D",
           "E",
           "V",
-          "E",
-          "E",
           "E"
         ],
         "Fulham": [
           "E",
+          "D",
+          "E",
           "E",
           "E",
           "V",
           "V",
           "D",
-          "E",
-          "E",
-          "D",
-          "D"
-        ],
-        "Hull City": [
-          "V",
-          "D",
-          "E",
-          "E",
-          "D",
-          "E",
-          "D",
-          "E",
-          "E",
-          "V"
-        ],
-        "Ipswich Town": [
-          "D",
-          "D",
-          "E",
-          "E",
-          "D",
-          "V",
-          "D",
-          "V",
-          "D",
-          "D"
-        ],
-        "Leeds United": [
-          "V",
-          "V",
-          "D",
-          "E",
-          "E",
-          "D",
-          "E",
-          "V",
           "E",
           "E"
         ],
+        "Hull City": [
+          "E",
+          "V",
+          "V",
+          "D",
+          "E",
+          "E",
+          "D",
+          "E",
+          "D",
+          "E"
+        ],
+        "Ipswich Town": [
+          "D",
+          "E",
+          "D",
+          "D",
+          "E",
+          "E",
+          "D",
+          "V",
+          "D",
+          "V"
+        ],
+        "Leeds United": [
+          "D",
+          "V",
+          "V",
+          "V",
+          "D",
+          "E",
+          "E",
+          "D",
+          "E",
+          "V"
+        ],
         "Liverpool": [
           "V",
-          "V",
-          "D",
-          "V",
-          "V",
-          "D",
-          "V",
           "E",
+          "V",
+          "V",
+          "D",
+          "V",
+          "V",
+          "D",
           "V",
           "E"
         ],
         "Manchester City": [
+          "V",
+          "E",
           "E",
           "D",
           "D",
           "D",
-          "V",
-          "V",
           "V",
           "V",
           "V",
@@ -1786,77 +1826,77 @@
         ],
         "Manchester United": [
           "D",
-          "E",
           "D",
           "D",
           "E",
-          "E",
-          "E",
-          "D",
-          "E",
-          "V"
-        ],
-        "Newcastle United": [
-          "E",
-          "E",
-          "D",
-          "V",
-          "D",
-          "D",
-          "V",
-          "D",
-          "E",
-          "V"
-        ],
-        "Nottingham Forest": [
-          "D",
-          "V",
-          "D",
-          "E",
-          "D",
-          "D",
-          "D",
-          "V",
-          "E",
-          "E"
-        ],
-        "Sunderland": [
-          "E",
-          "V",
-          "D",
-          "E",
-          "D",
-          "D",
           "D",
           "D",
           "E",
-          "V"
-        ],
-        "Tottenham Hotspur": [
-          "V",
-          "D",
-          "V",
-          "V",
-          "V",
-          "E",
-          "D",
           "E",
           "E",
           "D"
+        ],
+        "Newcastle United": [
+          "V",
+          "V",
+          "E",
+          "E",
+          "D",
+          "V",
+          "D",
+          "D",
+          "V",
+          "D"
+        ],
+        "Nottingham Forest": [
+          "E",
+          "V",
+          "D",
+          "V",
+          "D",
+          "E",
+          "D",
+          "D",
+          "D",
+          "V"
+        ],
+        "Sunderland": [
+          "D",
+          "D",
+          "E",
+          "V",
+          "D",
+          "E",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "Tottenham Hotspur": [
+          "E",
+          "V",
+          "V",
+          "D",
+          "V",
+          "V",
+          "V",
+          "E",
+          "D",
+          "E"
         ]
       },
       "best_home": "Arsenal",
       "worst_home": "Crystal Palace",
-      "best_away": "Arsenal",
+      "best_away": "Liverpool",
       "worst_away": "Sunderland",
-      "best_attack_team": "Brighton",
+      "best_attack_team": "Brighton, Manchester City",
       "best_attack_gols": 26,
       "worst_attack_team": "Sunderland",
-      "worst_attack_gols": 8,
-      "best_defense_team": "Arsenal",
-      "best_defense_gols": 7,
+      "worst_attack_gols": 9,
+      "best_defense_team": "Arsenal, Brighton",
+      "best_defense_gols": 10,
       "worst_defense_team": "Crystal Palace",
-      "worst_defense_gols": 27
+      "worst_defense_gols": 32
     }
   },
   "Championship": {
