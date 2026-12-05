@@ -1,24 +1,24 @@
-Middlesbrough 18 10 5 3 34 22 12 35
-Wolverhampton 18 10 5 3 31 19 12 35
-West Bromwich 18 10 5 3 29 18 11 35
-Stoke City 18 11 2 5 27 20 7 35
-Birmingham City 18 9 5 4 32 19 13 32
-Southampton 18 10 5 3 34 16 18 31
-Swansea City 18 9 3 6 28 22 6 30
-Queens Park Rangers 18 7 8 3 27 20 7 29
-Blackburn Rovers 18 8 4 6 26 25 1 28
-West Ham 18 7 6 5 39 25 14 27
-Sheffield United 18 7 6 5 27 21 6 27
-Norwich City 18 8 2 8 36 27 9 26
-Portsmouth 18 7 5 6 22 20 2 26
-Wrexham 18 6 7 5 21 21 0 25
-Bolton Wanderers 18 6 3 9 26 35 -9 21
-Charlton Athletic 18 5 5 8 18 26 -8 20
-Bristol City 18 5 4 9 17 28 -11 19
-Millwall 18 5 3 10 24 31 -7 18
-Cardiff City 18 4 6 8 28 36 -8 18
-Watford 18 4 4 10 13 28 -15 16
-Lincoln City 18 4 4 10 15 31 -16 16
+Wolverhampton 19 11 5 3 35 20 15 38
+West Bromwich 19 11 5 3 31 18 13 38
+Stoke City 19 12 2 5 28 20 8 38
+Middlesbrough 19 10 6 3 35 23 12 36
+Swansea City 19 10 3 6 32 24 8 33
+Birmingham City 19 9 5 5 33 21 12 32
+Southampton 19 10 5 4 35 20 15 31
+Queens Park Rangers 19 7 8 4 27 21 6 29
+West Ham 19 7 7 5 40 26 14 28
+Sheffield United 19 7 7 5 28 22 6 28
+Blackburn Rovers 19 8 4 7 27 28 -1 28
+Norwich City 19 8 3 8 37 28 9 27
+Portsmouth 19 7 5 7 22 22 0 26
+Wrexham 19 6 8 5 22 22 0 26
+Bolton Wanderers 19 7 3 9 29 36 -7 24
+Charlton Athletic 19 6 5 8 20 27 -7 23
+Millwall 19 6 3 10 26 32 -6 21
+Cardiff City 19 5 6 8 31 38 -7 21
+Bristol City 19 5 4 10 19 32 -13 19
+Watford 19 4 4 11 14 30 -16 16
+Lincoln City 19 4 4 11 17 34 -17 16
 Burnley 18 2 8 8 25 35 -10 14
 Preston North End 18 3 4 11 19 32 -13 13
-Derby County 18 2 5 11 14 35 -21 11
+Derby County 19 2 6 11 15 36 -21 12
