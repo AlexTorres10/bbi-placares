@@ -1,24 +1,24 @@
 Boreham Wood 19 16 3 0 53 22 31 51
-Harrogate Town 19 12 2 5 42 26 16 38
-Yeovil Town 19 10 5 4 43 25 18 35
-Southend United 19 10 5 4 44 31 13 35
+Harrogate Town 20 12 3 5 43 27 16 39
+Southend United 20 10 6 4 45 32 13 36
+Yeovil Town 20 10 5 5 43 28 15 35
+Worthing 20 10 5 5 40 31 9 35
 AFC Fylde 19 10 3 6 34 29 5 33
 Carlisle United 19 9 5 5 37 25 12 32
-Worthing 19 9 5 5 38 31 7 32
+Altrincham 20 10 2 8 29 31 -2 32
 FC Halifax Town 19 9 4 6 36 21 15 31
 Barrow 18 9 4 5 30 21 9 31
-Altrincham 19 10 1 8 28 30 -2 31
 Sutton United 19 8 4 7 21 23 -2 28
-Hornchurch 19 8 1 10 20 31 -11 25
-Aldershot Town 19 7 3 9 23 25 -2 24
-Woking 18 7 3 8 29 32 -3 24
+Hartlepool United 20 8 1 11 26 29 -3 25
+Wealdstone 20 7 4 9 30 34 -4 25
+Hornchurch 20 8 1 11 22 34 -12 25
+Woking 19 7 3 9 30 34 -4 24
+Aldershot Town 20 7 3 10 25 30 -5 24
 Kidderminster Harriers 19 5 8 6 21 22 -1 23
-Wealdstone 19 6 4 9 28 33 -5 22
-Hartlepool United 19 7 1 11 23 29 -6 22
-Eastleigh 19 6 4 9 24 31 -7 22
-Tamworth 18 6 2 10 29 38 -9 20
-Forest Green Rovers 16 5 4 7 25 29 -4 19
-Solihull Moors 19 6 1 12 23 43 -20 19
-Boston United 19 5 3 11 21 33 -12 18
+Forest Green Rovers 17 6 4 7 30 31 -1 22
+Eastleigh 20 6 4 10 25 33 -8 22
+Solihull Moors 20 7 1 12 25 44 -19 22
+Tamworth 19 6 3 10 30 39 -9 21
+Boston United 20 5 3 12 21 35 -14 18
 Scunthorpe United 18 3 2 13 21 35 -14 11
-Gateshead 18 2 1 15 12 40 -28 7
+Gateshead 19 3 1 15 15 42 -27 10
