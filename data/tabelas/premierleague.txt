@@ -16,5 +16,5 @@ Coventry City 15 5 0 10 16 33 -17 15
 Fulham 15 2 7 6 15 20 -5 13
 Sunderland 15 3 4 8 12 23 -11 13
 Ipswich Town 15 3 3 9 18 31 -13 12
-Manchester United 14 2 5 7 18 30 -12 11
-Crystal Palace 14 2 2 10 18 35 -17 8
+Manchester United 15 2 5 8 19 32 -13 11
+Crystal Palace 15 3 2 10 20 36 -16 11
