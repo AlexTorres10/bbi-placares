@@ -1,24 +1,24 @@
-Boreham Wood 22 17 4 1 58 26 32 55
-Southend United 23 12 6 5 51 37 14 42
-Carlisle United 22 12 5 5 46 28 18 41
-Harrogate Town 22 12 4 6 46 31 15 40
-Yeovil Town 22 11 6 5 47 30 17 39
-Worthing 23 11 6 6 45 37 8 39
-AFC Fylde 22 12 3 7 41 35 6 39
-Barrow 21 11 5 5 36 23 13 38
-Altrincham 23 11 3 9 32 34 -2 36
-FC Halifax Town 22 10 5 7 40 26 14 35
-Woking 22 9 3 10 37 39 -2 30
-Aldershot Town 23 9 3 11 29 33 -4 30
-Kidderminster Harriers 22 7 8 7 26 26 0 29
-Sutton United 22 8 5 9 24 30 -6 29
-Hornchurch 23 9 2 12 25 37 -12 29
-Eastleigh 23 8 4 11 31 38 -7 28
-Forest Green Rovers 20 7 6 7 35 34 1 27
-Hartlepool United 23 8 3 12 29 33 -4 27
-Wealdstone 23 7 6 10 33 40 -7 27
-Solihull Moors 23 8 1 14 30 49 -19 25
-Tamworth 22 6 4 12 32 46 -14 22
-Boston United 23 5 3 15 24 43 -19 18
-Scunthorpe United 21 4 3 14 30 42 -12 15
-Gateshead 22 3 2 17 17 47 -30 11
+Boreham Wood 23 18 4 1 61 26 35 58
+Southend United 24 13 6 5 54 37 17 45
+Harrogate Town 23 13 4 6 49 31 18 43
+Worthing 24 12 6 6 48 38 10 42
+AFC Fylde 23 13 3 7 43 36 7 42
+Carlisle United 23 12 5 6 47 30 17 41
+Yeovil Town 23 11 6 6 48 32 16 39
+Barrow 22 11 6 5 37 24 13 39
+Altrincham 24 11 4 9 33 35 -2 37
+FC Halifax Town 23 10 5 8 41 28 13 35
+Woking 23 10 3 10 39 40 -1 33
+Kidderminster Harriers 23 8 8 7 32 28 4 32
+Forest Green Rovers 21 8 6 7 41 34 7 30
+Hartlepool United 24 9 3 12 31 34 -3 30
+Aldershot Town 24 9 3 12 30 36 -6 30
+Eastleigh 24 8 5 11 32 39 -7 29
+Sutton United 23 8 5 10 24 33 -9 29
+Hornchurch 24 9 2 13 25 40 -15 29
+Wealdstone 24 7 7 10 34 41 -7 28
+Solihull Moors 24 8 1 15 30 55 -25 25
+Tamworth 23 6 4 13 34 52 -18 22
+Scunthorpe United 22 5 3 14 32 43 -11 18
+Boston United 24 5 3 16 24 46 -22 18
+Gateshead 23 3 2 18 18 49 -31 11
