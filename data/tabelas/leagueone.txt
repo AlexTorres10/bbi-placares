@@ -1,24 +1,24 @@
-Stockport County 21 13 3 5 40 18 22 42
-Huddersfield Town 20 12 6 2 38 19 19 42
-Oxford United 21 11 7 3 35 22 13 40
-Luton Town 20 10 5 5 40 28 12 35
-Reading 21 10 4 7 41 25 16 34
-Bradford City 20 9 7 4 21 16 5 34
-Leicester City 20 9 5 6 32 26 6 32
-Milton Keynes Dons 21 7 10 4 38 29 9 31
-Cambridge United 20 8 6 6 28 31 -3 30
-Sheffield Wednesday 21 7 8 6 31 25 6 29
-Plymouth Argyle 21 8 5 8 28 30 -2 29
-Notts County 19 7 7 5 22 17 5 28
-Leyton Orient 20 8 3 9 29 23 6 27
-Doncaster Rovers 20 7 5 8 25 29 -4 26
-Burton Albion 21 6 7 8 29 36 -7 25
-Wycombe Wanderers 20 5 9 6 31 35 -4 24
-Wigan Athletic 21 6 5 10 21 30 -9 23
-Stevenage 19 5 7 7 19 19 0 22
-Mansfield Town 20 5 7 8 25 29 -4 22
-AFC Wimbledon 20 5 5 10 16 33 -17 20
-Peterborough 21 4 7 10 20 34 -14 19
-Blackpool 20 3 6 11 21 32 -11 15
-Barnsley 21 3 6 12 23 39 -16 15
-Bromley 20 3 6 11 18 46 -28 15
+Stockport County 22 13 4 5 41 19 22 43
+Huddersfield Town 21 12 7 2 39 20 19 43
+Oxford United 22 11 7 4 36 24 12 40
+Luton Town 21 11 5 5 43 29 14 38
+Bradford City 21 10 7 4 24 16 8 37
+Reading 22 10 4 8 42 27 15 34
+Milton Keynes Dons 22 8 10 4 40 30 10 34
+Leicester City 21 9 6 6 33 27 6 33
+Cambridge United 21 9 6 6 29 31 -2 33
+Sheffield Wednesday 22 8 8 6 36 25 11 32
+Notts County 20 7 8 5 23 18 5 29
+Plymouth Argyle 22 8 5 9 29 32 -3 29
+Leyton Orient 21 8 4 9 30 24 6 28
+Wycombe Wanderers 21 6 9 6 35 35 0 27
+Doncaster Rovers 21 7 5 9 25 30 -5 26
+Burton Albion 22 6 7 9 30 40 -10 25
+Wigan Athletic 22 6 6 10 22 31 -9 24
+Stevenage 20 5 7 8 19 23 -4 22
+Mansfield Town 21 5 7 9 25 34 -9 22
+Peterborough 22 5 7 10 22 35 -13 22
+AFC Wimbledon 21 5 5 11 17 36 -19 20
+Barnsley 22 4 6 12 27 40 -13 18
+Bromley 21 4 6 11 20 47 -27 18
+Blackpool 21 3 6 12 21 35 -14 15
