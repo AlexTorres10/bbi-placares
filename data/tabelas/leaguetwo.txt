@@ -4,7 +4,7 @@ Chesterfield 21 11 4 6 38 25 13 37
 Tranmere Rovers 21 9 8 4 33 23 10 35
 Walsall 20 8 9 3 31 19 12 33
 Grimsby Town 21 8 8 5 35 25 10 32
-Port Vale 20 9 5 6 29 25 4 32
+Port Vale 21 9 5 7 30 27 3 32
 Fleetwood Town 21 8 7 6 26 22 4 31
 Gillingham 21 8 7 6 30 30 0 31
 York City 21 8 6 7 36 33 3 30
@@ -17,8 +17,8 @@ Rochdale 21 8 3 10 29 37 -8 27
 Oldham Athletic 21 6 6 9 25 29 -4 24
 Shrewsbury Town 21 7 3 11 26 39 -13 24
 Swindon Town 21 6 5 10 18 29 -11 23
+Colchester United 21 5 6 10 20 29 -9 21
 Northampton Town 21 4 8 9 16 24 -8 20
 Bristol Rovers 21 6 2 13 22 33 -11 20
 Crawley Town 20 4 7 9 22 33 -11 19
-Colchester United 20 4 6 10 18 28 -10 18
 Rotherham United 20 3 7 10 26 36 -10 16
