@@ -1,24 +1,24 @@
-Barnet 20 11 7 2 38 22 16 40
-Salford City 21 11 5 5 32 23 9 38
-Chesterfield 21 11 4 6 38 25 13 37
-Tranmere Rovers 21 9 8 4 33 23 10 35
-Walsall 20 8 9 3 31 19 12 33
-Grimsby Town 21 8 8 5 35 25 10 32
-Port Vale 21 9 5 7 30 27 3 32
-Fleetwood Town 21 8 7 6 26 22 4 31
-Gillingham 21 8 7 6 30 30 0 31
-York City 21 8 6 7 36 33 3 30
-Crewe Alexandra 21 6 11 4 30 31 -1 29
-Newport County 21 6 10 5 32 26 6 28
-Exeter City 21 7 7 7 18 17 1 28
-Cheltenham Town 21 8 4 9 32 36 -4 28
-Accrington 21 6 9 6 32 29 3 27
-Rochdale 21 8 3 10 29 37 -8 27
-Oldham Athletic 21 6 6 9 25 29 -4 24
-Shrewsbury Town 21 7 3 11 26 39 -13 24
-Swindon Town 21 6 5 10 18 29 -11 23
-Colchester United 21 5 6 10 20 29 -9 21
-Northampton Town 21 4 8 9 16 24 -8 20
-Bristol Rovers 21 6 2 13 22 33 -11 20
-Crawley Town 20 4 7 9 22 33 -11 19
-Rotherham United 20 3 7 10 26 36 -10 16
+Barnet 21 11 7 3 39 25 14 40
+Salford City 22 11 6 5 32 23 9 39
+Chesterfield 22 11 4 7 39 27 12 37
+Walsall 21 9 9 3 33 20 13 36
+Grimsby Town 22 9 8 5 37 26 11 35
+Tranmere Rovers 22 9 8 5 33 24 9 35
+Port Vale 22 10 5 7 31 27 4 35
+Gillingham 22 9 7 6 33 31 2 34
+Fleetwood Town 22 8 8 6 28 24 4 32
+Crewe Alexandra 22 7 11 4 31 31 0 32
+York City 22 8 7 7 38 35 3 31
+Exeter City 22 8 7 7 19 17 2 31
+Newport County 22 6 11 5 32 26 6 29
+Accrington 22 6 10 6 35 32 3 28
+Cheltenham Town 22 8 4 10 32 37 -5 28
+Rochdale 22 8 4 10 29 37 -8 28
+Shrewsbury Town 22 7 4 11 26 39 -13 25
+Oldham Athletic 22 6 6 10 26 31 -5 24
+Colchester United 22 6 6 10 23 29 -6 24
+Northampton Town 22 5 8 9 17 24 -7 23
+Swindon Town 22 6 5 11 18 30 -12 23
+Bristol Rovers 22 6 2 14 22 34 -12 20
+Crawley Town 21 4 7 10 22 36 -14 19
+Rotherham United 21 3 8 10 29 39 -10 17
