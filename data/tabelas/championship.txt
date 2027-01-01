@@ -1,24 +1,24 @@
-Middlesbrough 21 12 6 3 40 24 16 42
-Wolverhampton 21 12 6 3 37 21 16 42
-Stoke City 21 13 2 6 29 22 7 41
-West Bromwich 21 11 6 4 32 20 12 39
-Birmingham City 21 10 6 5 37 24 13 36
-Swansea City 21 10 4 7 34 27 7 34
-Southampton 21 10 6 5 37 25 12 32
-Sheffield United 21 8 8 5 33 24 9 32
-Queens Park Rangers 21 8 8 5 30 24 6 32
-West Ham 21 8 7 6 42 28 14 31
-Bolton Wanderers 21 9 3 9 32 37 -5 30
-Norwich City 21 8 5 8 41 32 9 29
-Wrexham 21 7 8 6 24 23 1 29
-Portsmouth 21 8 5 8 23 23 0 29
-Blackburn Rovers 21 8 5 8 29 31 -2 29
-Cardiff City 21 6 7 8 36 40 -4 25
-Charlton Athletic 21 6 6 9 21 30 -9 24
-Millwall 21 6 5 10 29 35 -6 23
-Lincoln City 21 5 5 11 21 36 -15 20
-Bristol City 21 5 4 12 19 37 -18 19
-Derby County 21 4 6 11 19 36 -17 18
-Watford 21 4 5 12 19 36 -17 17
-Burnley 21 2 10 9 27 40 -13 16
-Preston North End 21 3 5 13 21 37 -16 14
+Middlesbrough 22 13 6 3 41 24 17 45
+Wolverhampton 22 12 6 4 38 24 14 42
+West Bromwich 22 12 6 4 34 20 14 42
+Stoke City 22 13 3 6 32 25 7 42
+Birmingham City 22 10 6 6 37 26 11 36
+Southampton 22 11 6 5 40 27 13 35
+Swansea City 22 10 5 7 35 28 7 35
+West Ham 22 9 7 6 44 28 16 34
+Norwich City 22 9 5 8 44 33 11 32
+Sheffield United 22 8 8 6 33 26 7 32
+Queens Park Rangers 22 8 8 6 31 26 5 32
+Wrexham 22 8 8 6 26 24 2 32
+Bolton Wanderers 22 9 3 10 34 40 -6 30
+Portsmouth 22 8 5 9 23 24 -1 29
+Blackburn Rovers 22 8 5 9 31 34 -3 29
+Cardiff City 22 7 7 8 40 41 -1 28
+Charlton Athletic 22 6 7 9 22 31 -9 25
+Millwall 22 6 6 10 30 36 -6 24
+Lincoln City 22 5 6 11 22 37 -15 21
+Watford 22 5 5 12 22 38 -16 20
+Derby County 22 4 7 11 20 37 -17 19
+Bristol City 22 5 4 13 20 41 -21 19
+Burnley 22 2 11 9 30 43 -13 17
+Preston North End 22 3 6 13 22 38 -16 15
